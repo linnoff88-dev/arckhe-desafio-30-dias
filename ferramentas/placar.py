@@ -120,6 +120,9 @@ def teste():
         ";".join(next(csv.reader([l]))) for l in linhas) + "\n"
     r2 = placar(ler(io.StringIO(excel)))
     assert (r2["feitos"], r2["contatos"], r2["conversas"]) == (16, 20, 8)
+    # e gravado na codificação antiga do Windows (sem UTF-8)
+    r3 = placar(ler(io.StringIO(decodificar(excel.lstrip("﻿").encode("cp1252")))))
+    assert (r3["feitos"], r3["contatos"], r3["conversas"]) == (16, 20, 8)
 
     for ruim, msg in [
         ("dia,tarefa\n1,x\n", "cabeçalho"),
@@ -132,7 +135,7 @@ def teste():
             pass
         else:
             raise AssertionError("deveria recusar: " + msg)
-    print("OK: 4 grupos de testes passaram (vazia, preenchida, salva pelo Excel com ponto e vírgula, entradas inválidas).")
+    print("OK: 4 grupos de testes passaram (vazia, preenchida, salva pelo Excel com ponto e vírgula e na codificação do Windows, entradas inválidas).")
 
 
 def main():
@@ -145,8 +148,20 @@ def main():
         return
     if not a.planilha:
         p.error("informe o caminho da planilha ou use --teste")
-    with open(a.planilha, newline="", encoding="utf-8") as f:
-        imprimir(placar(ler(f)))
+    try:
+        with open(a.planilha, "rb") as f:
+            dados = f.read()
+    except OSError as e:
+        raise SystemExit(f"Não consegui abrir a planilha: {e}")
+    imprimir(placar(ler(io.StringIO(decodificar(dados)))))
+
+
+def decodificar(dados):
+    """UTF-8 (o padrão) ou, se falhar, a codificação antiga do Windows que o Excel às vezes usa."""
+    try:
+        return dados.decode("utf-8")
+    except UnicodeDecodeError:
+        return dados.decode("cp1252", errors="replace")
 
 
 if __name__ == "__main__":

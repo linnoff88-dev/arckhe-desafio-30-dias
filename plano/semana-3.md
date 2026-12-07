@@ -4,6 +4,8 @@
 
 **O que é o piloto:** um trabalho pequeno, gratuito ou barato, que o dono aprova sozinho, com escopo fechado e data para acabar. Não é "vou fazer um robô para você". É: entender a tarefa, medir como ela está, fazer uma correção pequena e acompanhar. A automação é só uma peça disso; o que você entrega de verdade é confiança.
 
+**Um piloto curto, de propósito:** aqui são uns 5 dias de uso real, para caber no mês. Um piloto completo dura de 30 a 60 dias (aula "Solução e preço que escala", no fim). O resultado destes 5 dias é um **primeiro sinal**, não a prova final: diga isso ao cliente e no estudo de caso.
+
 ---
 
 ## Dia 15 — Escopo de uma página e autorização por escrito (50 min)
