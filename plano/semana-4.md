@@ -13,7 +13,7 @@
 
 ## Dia 23 — Medir o depois (40 min)
 
-- [ ] Conte os **mesmos 2 números**, do **mesmo jeito** e no mesmo tipo de período da linha de base (dia 16).
+- [ ] Conte os **mesmos 2 números**, do **mesmo jeito** da linha de base (dia 16), mas **só nos dias de uso real** (do dia 19 ao dia 23). Compare por dia ou por conversa, nunca o total de uma semana com o de cinco dias.
 - [ ] Escreva antes e depois lado a lado, com as datas. Se o número não mudou ou piorou, escreva isso também: um piloto que não funcionou ensina e, contado com honestidade, ainda gera confiança.
 
 ## Dia 24 — Conversa de resultado, depoimento e permissão (45 min)

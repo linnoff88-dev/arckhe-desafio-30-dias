@@ -1,12 +1,14 @@
 # Desafio 30 Dias: o primeiro cliente de automação
 
-**Você aprendeu IA e automação e ainda não tem nenhum cliente nem um caso para mostrar? Em 30 dias, com 30 a 60 minutos por dia, você sai com conversas feitas, um piloto medido antes e depois, um estudo de caso e a sua primeira proposta paga enviada.** Kit grátis do INEMA: 4 semanas com uma meta por semana, roteiro de conversa, modelos de mensagem, mapa de automações por nicho, planilha e um placar que mostra onde você está.
+**Você aprendeu IA e automação e ainda não tem nenhum cliente nem um caso para mostrar? Este desafio te dá uma tarefa de 30 a 60 minutos para cada um dos 30 dias, com um caminho claro: conversar com quem você já conhece, fazer um piloto medido antes e depois, transformar em estudo de caso e enviar a sua primeira proposta paga.** Kit grátis do INEMA: 4 semanas com uma meta por semana, roteiro de conversa, modelos de mensagem, mapa de automações por nicho, planilha e um placar que mostra onde você está.
 
 🎬 Vídeo: <!-- VIDEO -->
 
 📖 Guia: https://inematds.github.io/desafio-30-dias/guia/
 
 🇧🇷 Português · [🇺🇸 English](README.en.md) · [🇪🇸 Español](README.es.md)
+
+Os arquivos do kit estão em português; o README também está em inglês e espanhol.
 
 ## Para quem é
 
@@ -53,7 +55,7 @@ Abra pela importação para as colunas não virarem uma só:
 - **Excel em português:** Dados → Obter Dados → De Texto/CSV → delimitador "Vírgula".
 - **LibreOffice:** Arquivo → Abrir → marque "Vírgula".
 
-Para o placar ler, salve de novo como CSV com as mesmas 6 colunas. Prefere papel? Imprima os 4 arquivos do plano e marque as caixas à mão; o placar é opcional.
+Para o placar ler, salve de novo como CSV com as mesmas 6 colunas. O placar aceita vírgula ou ponto e vírgula como separador e a marca invisível que o Excel às vezes grava no início do arquivo: **testado em 07/12/2026** com arquivos montados nesses dois formatos (`--teste`). A ida e volta real pelo Excel e pelo Google Sheets não foi testada aqui; se o placar recusar o arquivo, ele diz qual é o problema (cabeçalho, dia faltando ou número inválido). Prefere papel? Imprima os 4 arquivos do plano e marque as caixas à mão; o placar é opcional.
 
 ## O processo, do início ao fim
 
@@ -78,7 +80,7 @@ Para o placar ler, salve de novo como CSV com as mesmas 6 colunas. Prefere papel
 
 ## O que o desafio não faz
 
-**O desafio não garante cliente.** Ele garante um método e constância: 30 dias com uma tarefa clara por dia, conversas de verdade, um piloto medido e uma proposta enviada. O "sim" depende do cliente, do momento dele e do seu preço. O exemplo do kit é **fictício** e termina com a proposta enviada e sem resposta ainda, porque esse é um fim normal. Nenhum número do kit é dado de mercado: os números que valem são os que **você** contar com o seu cliente.
+**O desafio não garante cliente.** Ele garante um método e constância: 30 dias com uma tarefa clara por dia. As conversas, o piloto e a proposta são aonde o plano leva, mas dependem de alguém dizer sim no caminho; o "sim" à proposta depende do cliente, do momento dele e do seu preço. O exemplo do kit é **fictício** e termina com a proposta enviada e sem resposta ainda, porque esse é um fim normal. Nenhum número do kit é dado de mercado: os números que valem são os que **você** contar com o seu cliente.
 
 Não use o kit para disparo em massa, lista comprada ou contatos tirados de sites e grupos. Ele foi feito para a sua rede próxima, uma pessoa por vez.
 

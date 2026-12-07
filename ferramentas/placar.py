@@ -43,7 +43,10 @@ def numero(valor, dia, coluna):
 
 
 def ler(arquivo):
-    leitor = csv.DictReader(arquivo)
+    texto = arquivo.read().lstrip("﻿")  # o Excel às vezes grava uma marca invisível no início
+    primeira = texto.splitlines()[0] if texto else ""
+    separador = ";" if primeira.count(";") > primeira.count(",") else ","  # Excel em português costuma usar ;
+    leitor = csv.DictReader(io.StringIO(texto), delimiter=separador)
     if [c.strip() for c in (leitor.fieldnames or [])] != COLUNAS:
         raise SystemExit("Cabeçalho esperado: " + ",".join(COLUNAS))
     linhas = {}
@@ -112,6 +115,12 @@ def teste():
     assert [s[3] for s in r["semanas"]] == [7, 7, 2, 0]
     assert [f for _, _, f in r["marcos"]] == [True, True, True, False, False, False, False, False]
 
+    # o mesmo conteúdo salvo pelo Excel em português: ponto e vírgula e marca invisível no início
+    excel = "﻿" + cab.replace(",", ";") + "\n".join(
+        ";".join(next(csv.reader([l]))) for l in linhas) + "\n"
+    r2 = placar(ler(io.StringIO(excel)))
+    assert (r2["feitos"], r2["contatos"], r2["conversas"]) == (16, 20, 8)
+
     for ruim, msg in [
         ("dia,tarefa\n1,x\n", "cabeçalho"),
         (cab + "".join(f"{d},t,,,,\n" for d in range(1, 30)), "dia faltando"),
@@ -123,7 +132,7 @@ def teste():
             pass
         else:
             raise AssertionError("deveria recusar: " + msg)
-    print("OK: 3 grupos de testes passaram (vazia, preenchida, entradas inválidas).")
+    print("OK: 4 grupos de testes passaram (vazia, preenchida, salva pelo Excel com ponto e vírgula, entradas inválidas).")
 
 
 def main():

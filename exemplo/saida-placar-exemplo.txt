@@ -1,3 +1,5 @@
+# EXEMPLO FICTÍCIO — planilha preenchida com dados inventados (exemplo/acompanhamento-exemplo.csv).
+# Saída real de: python3 ferramentas/placar.py exemplo/acompanhamento-exemplo.csv (07/12/2026)
 PLACAR — Desafio 30 dias
 Dias feitos: 30 de 30
   Semana 1 (dias 1-7): 7 de 7

@@ -56,4 +56,4 @@ Sempre ofereça **dois horários**. "Quando for bom para você" costuma virar nu
 
 > Tranquilo, obrigado por responder! Se mudar alguma coisa, estou por aqui.
 
-Anote a cor na sua lista e siga. Não mande uma terceira mensagem.
+Anote "agora não" ao lado do nome na sua lista e siga. Não mande uma terceira mensagem.

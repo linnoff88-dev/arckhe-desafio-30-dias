@@ -2,7 +2,7 @@
 
 **Meta da semana:** 1 nicho escolhido, 20 contatos da sua rede próxima numa lista e os 20 convites enviados até o dia 7.
 
-**Por que começar pela rede próxima:** quem já conhece você atende a mensagem, responde com sinceridade e topa conversar 20 minutos. Ainda não é hora de lista fria nem de ligação para desconhecidos: isso vem depois, quando você tiver um caso para mostrar.
+**Por que este desafio começa pela rede próxima:** quem já conhece você atende a mensagem, responde com sinceridade e topa conversar 20 minutos, o que deixa o primeiro mês mais leve para quem nunca vendeu. Montar uma lista de empresas e ligar pedindo permissão é outro caminho, que também funciona do zero: está na aula "Lista que converte" e na aula "Ligação fria com permissão" do curso Vendas com IA 4 (links no fim). Você pode usar os dois.
 
 **Tempo por dia:** de 30 a 60 minutos. Anote cada dia em [`../planilha/acompanhamento.csv`](../planilha/acompanhamento.csv).
 
@@ -64,4 +64,5 @@ Você não vai vender nenhuma dessas 3 automações na conversa. Elas servem par
 
 Para aprofundar (grátis no INEMA):
 - Vendas com IA 4, aula "Ondas, confiança e nicho": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/nicho/
-- Vendas com IA 4, aula "Lista que converte" (para quando a rede próxima acabar): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/lista/
+- Vendas com IA 4, aula "Lista que converte": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/lista/
+- Vendas com IA 4, aula "Ligação fria com permissão": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/ligacao/

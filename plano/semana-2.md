@@ -11,7 +11,7 @@
 ## Dia 8 — Preparar a ficha e o segundo toque (40 min)
 
 - [ ] Copie a "Ficha da conversa" do fim do roteiro [`../roteiros/conversa-de-descoberta.md`](../roteiros/conversa-de-descoberta.md), uma para cada conversa marcada.
-- [ ] Para quem não respondeu os convites da semana 1: mande **um** segundo toque curto (modelo no fim de [`../modelos/mensagem-primeiro-contato.md`](../modelos/mensagem-primeiro-contato.md)). Depois disso, pare.
+- [ ] Para quem recebeu o convite nos dias 5 e 6 e não respondeu: mande **um** segundo toque curto (modelo no fim de [`../modelos/mensagem-primeiro-contato.md`](../modelos/mensagem-primeiro-contato.md)). Quem recebeu no dia 7 ganha o segundo toque no dia 10. Depois disso, pare.
 - [ ] Confirme as conversas marcadas para amanhã.
 
 ## Dias 9 a 13 — Uma ou duas conversas por dia (até 60 min por dia)
@@ -19,7 +19,7 @@
 Repita em cada um destes 5 dias:
 
 - [ ] **Dia 9** — conversa(s) do dia + ficha preenchida logo depois (10 min)
-- [ ] **Dia 10** — conversa(s) do dia + ficha preenchida
+- [ ] **Dia 10** — conversa(s) do dia + ficha preenchida + segundo toque para quem recebeu o convite no dia 7 e não respondeu
 - [ ] **Dia 11** — conversa(s) do dia + ficha preenchida
 - [ ] **Dia 12** — conversa(s) do dia + ficha preenchida
 - [ ] **Dia 13** — conversa(s) do dia + ficha preenchida

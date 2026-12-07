@@ -24,7 +24,7 @@
 
 **Os 20 contatos:** 4 donos de clínica, 5 recepcionistas ou ex-colegas de recepção, 11 pessoas que conhecem donos (a prima, um professor, uma contadora, amigos). Todos conhecidos dela; nenhum número tirado de site ou grupo.
 
-**Convites:** 7 no dia 5, 7 no dia 6, 6 no dia 7. Responderam 11 de 20; 7 conversas marcadas.
+**Convites:** 7 no dia 5, 7 no dia 6, 6 no dia 7. Responderam 11 de 20 até o dia 7; 7 conversas marcadas. Segundo toque: no dia 8 para os 5 sem resposta dos dias 5 e 6 (1 respondeu) e no dia 10 para os 4 do dia 7 (1 respondeu).
 
 ## Semana 2 — 7 conversas e 1 problema
 
@@ -65,7 +65,7 @@ A meta era 8; ela fez 7. Seguiu em frente.
 
 **Acompanhamento (dia 22):** a terceira pergunta ("o que está incomodando?") trouxe o próximo problema: faltas sem aviso nas segundas.
 
-**Depois (dia 23), mesmo jeito de contar, números fictícios:**
+**Depois (dia 23), mesmo jeito de contar, só nos dias de uso (19 a 23), números fictícios:** cronômetro da recepcionista nos dias 21 e 22; as 20 conversas novas que chegaram entre os dias 19 e 23.
 
 | Indicador | Antes (dia 16) | Depois (dia 23) |
 |---|---|---|
@@ -80,7 +80,7 @@ A meta era 8; ela fez 7. Seguiu em frente.
 
 **A conta da proposta (dias 26 e 27), com a calculadora do kit Quanto Cobrar e entradas fictícias:**
 
-1. **Só o piloto, cobrado** (1 pessoa, 8 h por semana na tarefa, automação tira 55%, ferramenta R$ 120/mês, 16 h dela a R$ 70): economia líquida de **R$ 189,40 por mês**, e as três faixas ficaram **abaixo do piso** dela (piso de R$ 1.723,08). Lição: um ajuste pequeno para uma pessoa só não paga o trabalho de quem implanta.
+1. **Só o piloto, cobrado** (1 pessoa, 8 h por semana na tarefa, automação tira 55%, ferramenta R$ 120/mês, 16 h dela a R$ 70). As 16 h são a estimativa dela para fazer o mesmo trabalho como serviço pago: no piloto ela gastou umas 8 h espalhadas entre os dias 15 e 24, e num serviço pago entram também documentação, ajustes pedidos e um mês de suporte: economia líquida de **R$ 189,40 por mês**, e as três faixas ficaram **abaixo do piso** dela (piso de R$ 1.723,08). Lição: um ajuste pequeno para uma pessoa só não paga o trabalho de quem implanta.
 2. **Escopo ampliado** (as duas recepcionistas, respostas + confirmação de consultas para atacar as faltas do dia 22, 12 h por semana cada, automação tira 50%, ferramenta R$ 150/mês, 20 h dela a R$ 70): economia líquida de **R$ 693,82 por mês**; piso de **R$ 2.153,85**; faixa provável com implantação de **R$ 2.775,27** + mensalidade de **R$ 104,07**, com margem de 49,6% para ela.
 
 **Proposta (dias 28 e 29):** uma página com 3 opções (só respostas; respostas + confirmação de consultas; as duas com acompanhamento mensal), a do meio na faixa provável. Apresentada numa conversa de 15 minutos. **Resposta: a dona pediu uma semana para pensar.** No mesmo dia, indicou duas colegas.
