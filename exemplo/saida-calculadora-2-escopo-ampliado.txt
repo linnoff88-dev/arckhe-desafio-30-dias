@@ -1,0 +1,46 @@
+# EXEMPLO FICTÍCIO — entradas inventadas para o exemplo do Desafio 30 dias (clínica fictícia).
+# Saída real do kit-quanto-cobrar/calculadora/calcula.py, rodado em 07/12/2026 com:
+# --salario 2100 --encargos 70 --horas-semana 12 --pessoas 2 --automatiza 50 --custo-ferramenta 150 --minhas-horas 20 --minha-hora 70
+KIT QUANTO COBRAR — custo da tarefa e faixas de preço (valores em R$)
+
+ENTRADAS
+  Salário mensal: R$ 2.100,00 (220 h/mês no contrato)
+  Encargos: 70%
+  Horas por semana na tarefa (por pessoa): 12
+  Pessoas: 2
+  Parte que a automação tira: 50%
+  Custo mensal da ferramenta: R$ 150,00
+  Suas horas para implantar: 20
+  Sua hora: R$ 70,00
+
+1. QUANTO A TAREFA MANUAL CUSTA HOJE
+  Hora da pessoa (sem encargos) .......... R$ 9,55
+  Hora com encargos ...................... R$ 16,23
+  Horas por mês gastas na tarefa ......... 104,0 h
+  Custo mensal da tarefa ................. R$ 1.687,64
+  Custo anual da tarefa .................. R$ 20.251,64
+
+2. QUANTO A AUTOMAÇÃO ECONOMIZA
+  Horas liberadas por mês ................ 52,0 h
+  Economia bruta por mês ................. R$ 843,82
+  (-) custo mensal da ferramenta ......... R$ 150,00
+  Economia líquida por mês ............... R$ 693,82
+  Economia líquida por ano ............... R$ 8.325,82
+
+3. FAIXAS DE PREÇO SUGERIDAS (número de partida para testar)
+  Implantação = N meses de economia líquida · Mensalidade = % da economia líquida
+  Retorno do cliente = implantação ÷ (economia − mensalidade)
+  Conservadora  implantação    R$ 1.387,64  (2 meses)  + mensalidade     R$ 69,38 (10%)  · retorno em 2,2 meses
+  Provável      implantação    R$ 2.775,27  (4 meses)  + mensalidade    R$ 104,07 (15%)  · retorno em 4,7 meses
+  Agressiva     implantação    R$ 4.162,91  (6 meses)  + mensalidade    R$ 138,76 (20%)  · retorno em 7,5 meses
+
+4. O SEU LADO DA CONTA
+  Seu custo de implantação (suas horas × sua hora) .. R$ 1.400,00
+  Piso com margem de 35% .......................... R$ 2.153,85
+  Conservadora  sua margem -0,9%  ⚠ ABAIXO DO PISO: não vale para você
+  Provável      sua margem 49,6%
+  Agressiva     sua margem 66,4%
+
+Lembrete: preço é teste. Proponha firme, mantenha o mesmo número por umas dez
+propostas e ajuste um degrau por vez. A mensalidade cobre MANUTENÇÃO; melhoria
+(coisa nova) é cobrada à parte ou com cota de horas.

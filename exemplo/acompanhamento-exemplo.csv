@@ -1,0 +1,31 @@
+dia,tarefa,feito,contatos,conversas,observacoes
+1,"Semana 1: notas de 3 nichos, escolher 1 e escrever a frase",sim,,,"EXEMPLO FICTÍCIO. Clínica 8, restaurante 6, loja 6. Frase: ajudo clínicas pequenas a parar de perder paciente por demora no WhatsApp"
+2,Semana 1: listar os primeiros 10 contatos,sim,,,"10 nomes: 4 donos de clínica, 3 recepcionistas, 3 que conhecem donos"
+3,Semana 1: completar 20 contatos e marcar os 5 mais próximos,sim,,,20 nomes; 5 com estrela
+4,Semana 1: ler o mapa e o roteiro e escrever 3 perguntas,sim,,,"Perguntas: tempo nas respostas repetidas, faltas, retorno"
+5,Semana 1: enviar os primeiros 7 convites,sim,7,,4 responderam no mesmo dia
+6,Semana 1: enviar mais 7 convites e ensaiar o roteiro,sim,7,,Ensaio gravado no celular: falei demais na abertura
+7,Semana 1: enviar os últimos 6 convites e revisar a semana,sim,6,,"11 de 20 responderam; 7 conversas marcadas"
+8,Semana 2: preparar fichas e mandar o segundo toque,sim,,,Segundo toque para 9; 2 responderam
+9,Semana 2: conversa(s) de descoberta e ficha,sim,,1,Clínica de fisioterapia: nível 3
+10,Semana 2: conversa(s) de descoberta e ficha,sim,,2,"Consultório odontológico: nível 2; estética: nível 1"
+11,Semana 2: conversa(s) de descoberta e ficha,sim,,1,Clínica de fisioterapia 2: nível 3
+12,Semana 2: conversa(s) de descoberta e ficha,sim,,2,"Psicologia: nível 2; fono: nível 4 (já tentou um sistema)"
+13,Semana 2: conversa(s) de descoberta e ficha,sim,,1,Odonto 2: nível 3; indicou uma colega
+14,Semana 2: escolher 1 problema e convidar para o piloto,sim,,,"Dor que mais repetiu: perguntas repetidas no WhatsApp (4 de 7). Fisioterapia 1 topou o piloto"
+15,Semana 3: escopo de uma página e autorização por escrito,sim,,,"Piloto gratuito; 3 itens dentro, 3 fora; de acordo por escrito"
+16,Semana 3: medir o antes (linha de base),sim,,,"Antes: 95 min/dia nas respostas repetidas; 42 min até a 1a resposta"
+17,Semana 3: montar a solução pequena,sim,,,Respostas prontas para 8 perguntas na conta da clínica
+18,Semana 3: testar e entregar,sim,,,Gravação de 3 min e passo a passo para a recepção
+19,Semana 3: primeiro dia de uso real,sim,,,Resposta de convênio estava desatualizada: corrigida
+20,Semana 3: ajuste e conversa curta,sim,,,Recepção pediu resposta para preparo de avaliação
+21,Semana 3: revisão da semana e rascunho do caso,sim,,,Rascunho com problema e antes
+22,Semana 4: acompanhamento de 15 minutos,sim,,,"O que incomoda: faltas sem aviso nas segundas"
+23,Semana 4: medir o depois,sim,,,"Depois: 40 min/dia; 9 min até a 1a resposta"
+24,"Semana 4: conversa de resultado, depoimento e permissão",sim,,,Depoimento em 3 frases; permissão só anonimizado
+25,Semana 4: escrever o estudo de caso,sim,,,Caso de uma página anonimizado
+26,Semana 4: levantar os números da proposta,sim,,,"2 recepcionistas; respostas + confirmação de consultas"
+27,Semana 4: fazer a conta no kit Quanto Cobrar,sim,,,"Só o piloto: abaixo do piso. Escopo ampliado: faixa provável"
+28,Semana 4: escrever a proposta de uma página,sim,,,3 opções; provável no meio
+29,Semana 4: enviar a proposta e pedir indicação,sim,,,Dono pediu uma semana para pensar; indicou 2 colegas
+30,Semana 4: revisão dos 30 dias e os próximos 30,sim,,,Próximos 30: as 2 indicações e a clínica de fono
