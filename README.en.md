@@ -1,10 +1,12 @@
 # 30-Day Challenge: your first automation client
 
+[![30-Day Challenge: your first automation client](guia/assets/banner-en.jpg)](https://inematds.github.io/desafio-30-dias/guia/en/)
+
 **You've learned AI and automation, but you still don't have a single client or a case to show? This challenge gives you a 30-to-60-minute task for each of the 30 days, with a clear path: talk to people you already know, run a pilot measured before and after, turn it into a case study, and send your first paid proposal.** A free kit from INEMA: 4 weeks with one goal per week, a conversation script, message templates, a map of automations by niche, a spreadsheet, and a scoreboard that shows where you stand.
 
 🎬 Video: <!-- VIDEO -->
 
-📖 Guide: https://inematds.github.io/desafio-30-dias/guia/
+📖 Guide: https://inematds.github.io/desafio-30-dias/guia/en/
 
 [🇧🇷 Português](README.md) · 🇺🇸 English · [🇪🇸 Español](README.es.md)
 
@@ -99,6 +101,7 @@ To go deeper, for free, at INEMA:
 - **"First Client with AI" videos:** https://inematds.github.io/primeiro-cliente-com-ia/videos/
 - **How Much to Charge kit** (week 4): https://inematds.github.io/kit-quanto-cobrar/guia/
 - **Show Up on Google and ChatGPT kit:** https://inematds.github.io/kit-apareca-nas-ias/guia/
+- **Photographer Prompt kit:** https://inematds.github.io/kit-prompt-fotografo/guia/
 - **Faceless Content kit:** https://inematds.github.io/kit-sem-aparecer/guia/
 - **Lead Responder** (an example automation to study and adapt): https://inematds.github.io/atende-leads/guia/
 

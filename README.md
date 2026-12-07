@@ -1,5 +1,7 @@
 # Desafio 30 Dias: o primeiro cliente de automação
 
+[![Desafio 30 Dias: o primeiro cliente de automação](guia/assets/banner.jpg)](https://inematds.github.io/desafio-30-dias/guia/)
+
 **Você aprendeu IA e automação e ainda não tem nenhum cliente nem um caso para mostrar? Este desafio te dá uma tarefa de 30 a 60 minutos para cada um dos 30 dias, com um caminho claro: conversar com quem você já conhece, fazer um piloto medido antes e depois, transformar em estudo de caso e enviar a sua primeira proposta paga.** Kit grátis do INEMA: 4 semanas com uma meta por semana, roteiro de conversa, modelos de mensagem, mapa de automações por nicho, planilha e um placar que mostra onde você está.
 
 🎬 Vídeo: <!-- VIDEO -->
@@ -99,6 +101,7 @@ Para aprofundar, de graça, no INEMA:
 - **Vídeos "Primeiro cliente com IA":** https://inematds.github.io/primeiro-cliente-com-ia/videos/
 - **Kit Quanto Cobrar** (semana 4): https://inematds.github.io/kit-quanto-cobrar/guia/
 - **Kit Apareça no Google e no ChatGPT:** https://inematds.github.io/kit-apareca-nas-ias/guia/
+- **Kit Prompt Fotógrafo:** https://inematds.github.io/kit-prompt-fotografo/guia/
 - **Kit Sem Aparecer:** https://inematds.github.io/kit-sem-aparecer/guia/
 - **Atende Leads** (exemplo de automação para estudar e adaptar): https://inematds.github.io/atende-leads/guia/
 

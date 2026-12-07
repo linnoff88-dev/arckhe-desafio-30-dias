@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<!--
+  Guía (ES) del kit "Desafío 30 Días: el primer cliente de automatización". Texto fuente: ../index.html (PT).
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desafío 30 Días: el primer cliente de automatización — kit gratis de INEMA</title>
+<meta name="description" content="Kit gratis de INEMA para quien aprendió automatización y todavía no tiene cliente: 30 días con una tarea por día, guion de conversación, plantillas de mensaje, mapa de automatizaciones por nicho, hoja de cálculo y un ejemplo ficticio completo.">
+<meta property="og:title" content="Desafío 30 Días: el primer cliente de automatización — kit gratis de INEMA">
+<meta property="og:description" content="Sabes automatizar. Falta el primer cliente. Una tarea por día, de la primera invitación a la primera propuesta. Gratis en inema.club, directo en internet.">
+<meta property="og:image" content="https://inematds.github.io/desafio-30-dias/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/desafio-30-dias/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/desafio-30-dias/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/desafio-30-dias/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206;
+    --amb:#FACC15; --amb-t:#FACC15;
+    --link:#FACC15; --foco:#FACC15;
+    --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --ok:#4ade80; --bad:#F0918A;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb:#a16207; --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --ok:#15803d; --bad:#A83426;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  code,pre{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO: grade 2x2 — título | banner ; botões | foto */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(1.05rem,1.9vw,1.3rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.17rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .largo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.m{max-width:760px;margin-top:24px}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .pub img{display:block;width:100%;height:auto;flex:none;aspect-ratio:3/2;object-fit:cover}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* linha do tempo das 4 semanas */
+  .tempo{margin-top:30px}
+  .lt{display:flex;gap:6px}
+  .lt-seg{min-width:0;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--fill);border-radius:12px;padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px}
+  .lt-seg .sem{font:800 .78rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t)}
+  .lt-seg .dias{font:600 .82rem Sora,sans-serif;color:var(--mut)}
+  .lt-seg b{font:800 1.02rem/1.25 Sora,sans-serif}
+  .lt-seg .meta{color:var(--mut);font-size:.9rem}
+  .reguas{position:relative;margin-top:16px;height:64px}
+  .regua{position:absolute;left:0;right:0;top:14px;height:4px;border-radius:4px;background:var(--line)}
+  .marco{position:absolute;top:6px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;width:64px;text-align:center}
+  .marco i{display:block;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--fill)}
+  .marco span{font:600 .72rem/1.15 Sora,sans-serif;color:var(--mut)}
+  .marco-leg{margin-top:6px;color:var(--mut);font-size:.9rem}
+  .passos{margin-top:30px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;border:2px solid var(--fill);color:var(--amb-t);font:800 1.35rem/42px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
+  .passo h3 small{display:block;font:600 .8rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+  .quem{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+  .analogia{margin-top:4px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+
+  /* as partes do kit */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:360px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .origem{color:var(--mut);font-size:.9rem}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .painel{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .painel .ctl{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .painel .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .linhas{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .linhas li{display:flex;gap:10px;align-items:center;font-size:.93rem;padding:6px 8px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+  .linhas .ic{flex:none;min-width:22px;text-align:center;font:600 .82rem Sora,sans-serif;color:var(--amb-t)}
+  .linhas .dim{color:var(--mut)}
+  .conf li{opacity:.35;transition:opacity .3s}
+  .conf li.vis{opacity:1}
+  .placar{margin-top:10px;font:600 .9rem Sora,sans-serif;text-align:center;min-height:1.4em}
+  .legenda{color:var(--mut);font-size:.82rem;margin-top:8px;text-align:center}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;color:var(--mut);white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:40px;padding-top:30px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.12rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:10px}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+  .questao .analogia{margin-top:18px}
+
+  /* exemplo fictício */
+  .selo-ficticio{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:10px 14px;border:2px dashed var(--bad);border-radius:10px;font:800 .9rem/1.3 Sora,sans-serif;color:var(--txt)}
+  .selo-ficticio b{color:var(--bad);letter-spacing:.08em;text-transform:uppercase}
+  .ex-sem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+  .ex-sem .bloco{padding:18px}
+  .ex-sem .sem{font:800 .75rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);display:block;margin-bottom:6px}
+  .ex-sem p{font-size:.94rem;color:var(--mut)}
+  .numeros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px;max-width:760px}
+  .numero{background:var(--card);border:1px dashed var(--dash);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero .fic{font:800 .7rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--bad)}
+  .numero b{font:800 2rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+  .real{margin-top:24px;max-width:52em}
+  .real ul{margin:10px 0 0;padding-left:1.2em;display:grid;gap:8px;color:var(--mut)}
+  .fim-ex{margin-top:20px;font-size:1.05rem;max-width:44em}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font-size:.88rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+  .opcional{margin-top:34px;font:800 1.15rem Sora,sans-serif}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+
+  /* vídeo */
+  .video-pendente{margin-top:22px;aspect-ratio:16/9;max-width:760px;border:1.5px dashed var(--dash);border-radius:16px;background:var(--bg2);display:grid;place-items:center;text-align:center;padding:20px;color:var(--mut);font:600 1rem Sora,sans-serif}
+
+  /* relacionados */
+  .rel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .rel a{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--txt)}
+  .rel a:hover{border-color:var(--fill)}
+  .rel .tipo{font:600 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .rel b{font:800 1.02rem/1.25 Sora,sans-serif}
+  .rel span.d{color:var(--mut);font-size:.9rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "f2" "bot" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos,.tres-c,.duas{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .jl-viz{max-width:420px;width:100%;margin:0 auto}
+    .rel{grid-template-columns:1fr 1fr}
+    .ex-sem{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:700px){
+    .lt{flex-direction:column}
+    .lt-seg{flex:none !important}
+    .reguas,.marco-leg{display:none}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .tag{margin-top:0}
+    .rel,.numeros,.ex-sem{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#passos">Las 4 semanas</a><a href="#kit">El kit</a><a href="#importantes">Preguntas</a><a href="#exemplo">Ejemplo</a><a href="#comecar">En la práctica</a><a href="#video">Video</a><a href="#relacionados">Cursos</a>
+  </nav>
+  <span class="lang" aria-label="Idioma">
+    <a href="../" hreflang="pt-BR">PT</a>
+    <a href="../en/" hreflang="en">EN</a>
+    <a class="on" href="./" aria-current="true">ES</a>
+  </span>
+</div></div>
+
+<!-- ========== INICIO ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="forte">Desafío 30 Días</span> <span class="esp">el primer cliente de automatización</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">Sabes automatizar.</span> <span class="l">Falta el primer cliente.</span> <span class="l"><em>Una tarea por día.</em></span></span>
+    </h1>
+    <p class="lead">Sabes armar una automatización, pero todavía no tienes ningún cliente ni un caso para mostrar. Este kit gratis te da una tarea de 30 a 60 minutos por día: conversar con quien ya conoces, hacer un piloto medido antes y después y enviar tu primera propuesta pagada.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Desafío 30 Días: el primer cliente de automatización, una tarea por día" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Ver cómo empezar hoy
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#exemplo">Ver el ejemplo de los 30 días</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y abierto. Sin programar: plan, guion, plantillas y hoja de cálculo.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Necesitas de 30 a 60 minutos por día y 20 personas que ya conoces.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No promete clientes: te da un camino con una tarea clara por día.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Una mujer sonríe con el celular en la mano en una clínica; al lado, un calendario de escritorio con días marcados" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== EN UNA FRASE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">En una frase</p>
+  <p class="frase"><strong>Quieres tu primer cliente de automatización y un caso real para mostrar.</strong> Este desafío gratuito de INEMA lo convierte en 30 tareas cortas, una por día, en 4 semanas. Incluye:</p>
+  <ul class="tres-j">
+    <li><b>el plan de los 30 días</b>: cada día con tarea, tiempo y "listo cuando";</li>
+    <li><b>el guion de la conversación</b>: las 5 preguntas para descubrir el problema del negocio;</li>
+    <li><b>las plantillas</b>: invitación, caso de estudio, testimonio y pedido de recomendación;</li>
+    <li><b>el mapa por nicho</b>: 8 tipos de negocio con 3 automatizaciones simples cada uno;</li>
+    <li><b>la hoja de cálculo</b>: donde marcas cada día y ves dónde estás.</li>
+  </ul>
+  <p class="mut">Está hecho para tu red cercana, una persona a la vez. Sin envíos masivos ni listas compradas.</p>
+</div></div></section>
+
+<!-- ========== PARA QUIÉN ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quién</p>
+  <h2>Es para ti si ya sabes automatizar y nunca vendiste</h2>
+  <div class="publicos">
+    <article class="pub"><img src="../assets/quem-estudante.jpg" alt="Joven estudiante arma una automatización en la laptop" loading="lazy" width="760" height="507">
+      <h3>Estudiaste IA y automatización</h3>
+      <p>Hiciste cursos, armaste pruebas, sabes usar un asistente de IA. Falta que alguien de afuera diga "esto me ayudó". El desafío te lleva hasta esa conversación.</p>
+      <p class="usa">Usa: <b>el mapa por nicho y el guion de la conversación</b></p></article>
+    <article class="pub"><img src="../assets/quem-freelancer.jpg" alt="Freelancer habla por celular con un cliente en un café" loading="lazy" width="760" height="507">
+      <h3>Eres freelancer y estás empezando</h3>
+      <p>Haces el trabajo, pero no tienes un caso con antes y después para mostrar. El piloto medido y el caso de estudio se convierten en esa prueba.</p>
+      <p class="usa">Usa: <b>el piloto, el caso de estudio y la propuesta</b></p></article>
+    <article class="pub"><img src="../assets/quem-transicao.jpg" alt="Mujer en su oficina en casa con cuaderno y laptop, decidida" loading="lazy" width="760" height="507">
+      <h3>Quieres cambiar de área</h3>
+      <p>Conoces un sector por dentro: recepción, tienda, oficina. Ese conocimiento se convierte en tu nicho, y las personas que ya conoces, en las primeras conversaciones.</p>
+      <p class="usa">Usa: <b>la semana 1 y las plantillas de invitación</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== CÓMO FUNCIONA: LAS 4 SEMANAS ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo"><img src="../assets/banner-grade-es.jpg" alt="Las etapas del desafío: nicho y 20 contactos, conversaciones de descubrimiento, piloto medido, caso de estudio, propuesta pagada y marcador" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Cómo funciona</p>
+  <h2>Las 4 semanas, una meta por semana</h2>
+  <p class="sub">Cada día tiene una tarea de 30 a 60 minutos, con casillas para marcar. Las metas (20 contactos, 8 conversaciones) son del desafío, no una estadística: sirven para que tengas un número que perseguir.</p>
+
+  <div class="tempo" aria-label="Línea de tiempo de los 30 días">
+    <div class="lt">
+      <div class="lt-seg" style="flex:7"><span class="sem">Semana 1</span><span class="dias">días 1 a 7</span><b>Nicho y 20 contactos</b><span class="meta">20 invitaciones enviadas</span></div>
+      <div class="lt-seg" style="flex:7"><span class="sem">Semana 2</span><span class="dias">días 8 a 14</span><b>Conversaciones de descubrimiento</b><span class="meta">8 conversaciones, 1 problema</span></div>
+      <div class="lt-seg" style="flex:7"><span class="sem">Semana 3</span><span class="dias">días 15 a 21</span><b>El piloto</b><span class="meta">medir el antes, entregar</span></div>
+      <div class="lt-seg" style="flex:9"><span class="sem">Semana 4</span><span class="dias">días 22 a 30</span><b>Caso y propuesta</b><span class="meta">1.ª propuesta pagada enviada</span></div>
+    </div>
+    <div class="reguas" aria-hidden="true">
+      <div class="regua"></div>
+      <div class="marco" style="left:21.7%"><i></i><span>día 7</span></div>
+      <div class="marco" style="left:45%"><i></i><span>día 14</span></div>
+      <div class="marco" style="left:51.7%"><i></i><span>día 16</span></div>
+      <div class="marco" style="left:58.3%"><i></i><span>día 18</span></div>
+      <div class="marco" style="left:75%"><i></i><span>día 23</span></div>
+      <div class="marco" style="left:85%"><i></i><span>día 25</span></div>
+      <div class="marco" style="left:96.7%"><i></i><span>día 29</span></div>
+    </div>
+    <p class="marco-leg">Los círculos son los hitos que sigue la hoja de cálculo: invitaciones (7), problema elegido (14), antes medido (16), piloto entregado (18), después medido (23), caso de estudio (25) y propuesta enviada (29).</p>
+  </div>
+
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3><small>Semana 1 · días 1 a 7</small>Elige un nicho y contacta a 20 personas</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Calificas 3 tipos de negocio (¿tiene dinero? ¿hablas con quien decide? ¿resuelve algo real hoy?), eliges uno y escribes tu frase: "Ayudo a [sector] a [dejar de perder o ganar] [qué]".</p></div>
+      <div class="quem"><span class="tag">Tú</span><p>Haces una lista de 20 personas que conoces de verdad, del nicho o que conocen a alguien de ahí, y le envías una invitación a cada una, con las plantillas del kit.</p></div>
+      <p class="porque"><span>Por qué</span>Quien ya te conoce responde el mensaje y acepta conversar 20 minutos.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3><small>Semana 2 · días 8 a 14</small>Conversa y elige 1 problema</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Tienes una o dos conversaciones por día con el guion de 5 preguntas y llenas la ficha. El día 14, eliges el problema que más se repitió e invitas a una persona al piloto.</p></div>
+      <div class="quem"><span class="tag">Tú</span><p>Envías un segundo mensaje, una sola vez, a quien no respondió.</p></div>
+      <p class="porque"><span>Por qué</span>Solo ofreces algo después de escuchar. El problema sale de la conversación, no de tus ganas de vender.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3><small>Semana 3 · días 15 a 21</small>Haz un piloto pequeño y mide</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Escribes el alcance en una página (qué entra, qué queda fuera, fechas, precio cero o bajo) y consigues la autorización por escrito.</p></div>
+      <div class="quem"><span class="tag">Tú</span><p>Mides el antes (por ejemplo, minutos por día en una tarea) antes de tocar cualquier cosa.</p></div>
+      <div class="quem"><span class="tag ia">La IA</span><p>Te ayuda a armar y probar la solución pequeña, con la herramienta que ya sabes usar.</p></div>
+      <p class="porque"><span>Por qué</span>Sin el antes medido, no tienes cómo mostrar lo que cambió.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3><small>Semana 4 · días 22 a 30</small>Conviértelo en caso y envía la propuesta</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Mides el después de la misma forma, pides un testimonio y el permiso para publicar, escribes el caso de estudio en una página y pides recomendaciones.</p></div>
+      <div class="quem"><span class="tag prog">La cuenta</span><p>El <a href="https://inematds.github.io/kit-quanto-cobrar/guia/" target="_blank" rel="noopener">kit Cuánto Cobrar</a> calcula el piso y el rango de precio. Escribes la propuesta de una página y la envías el día 29.</p></div>
+      <p class="porque"><span>Por qué</span>Un caso con antes y después es lo que hace que el próximo cliente confíe en ti.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== LAS 5 PIEZAS ========== -->
+<section id="kit"><div class="wrap">
+  <p class="kicker">Las 5 piezas</p>
+  <h2>El plan, el guion, el mapa, las plantillas y la hoja de cálculo</h2>
+  <p class="sub">Cada pieza entra en un momento del desafío. El plan dice qué hacer hoy; las otras cuatro te dan el texto, las preguntas y el lugar para anotar.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel">
+          <ul class="linhas">
+            <li><span class="ic">1</span><span>Tres nichos y una elección <span class="dim">· 45 min</span></span></li>
+            <li><span class="ic">2</span><span>Los primeros 10 nombres <span class="dim">· 40 min</span></span></li>
+            <li><span class="ic">3</span><span>Completar los 20 <span class="dim">· 40 min</span></span></li>
+            <li><span class="ic">4</span><span>Saber sobre qué vas a preguntar <span class="dim">· 35 min</span></span></li>
+            <li><span class="ic">5</span><span>Primeras 7 invitaciones <span class="dim">· 45 min</span></span></li>
+            <li><span class="ic">6</span><span>Otras 7 invitaciones y un ensayo <span class="dim">· 45 min</span></span></li>
+            <li><span class="ic">7</span><span>Últimas 6 invitaciones y revisión <span class="dim">· 40 min</span></span></li>
+          </ul>
+          <p class="legenda">La semana 1, tal como está en el plan</p>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Pieza 1</p>
+        <h3>El plan de los 30 días</h3>
+        <p class="bom">Para saber exactamente qué hacer hoy.</p>
+        <p>Cuatro archivos, uno por semana. Cada día tiene la tarea en casillas para marcar, el tiempo previsto y una línea "listo cuando", para que sepas que terminaste. Se puede imprimir y marcar a mano.</p>
+        <p class="analogia"><b>Como en el día a día:</b> la rutina del gimnasio. No decides el entrenamiento en el momento: abres la rutina del día y la haces.</p>
+        <ul class="chips"><li>30 días</li><li>30 a 60 min por día</li><li>8 hitos</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel">
+          <ul class="linhas">
+            <li><span class="ic">1</span><span>¿Cómo funciona hoy?</span></li>
+            <li><span class="ic">2</span><span>¿Cuánto tiempo toma?</span></li>
+            <li><span class="ic">3</span><span>¿Quién lo hace?</span></li>
+            <li><span class="ic">4</span><span>¿Qué pasa si no se hace?</span></li>
+            <li><span class="ic">5</span><span>¿Qué has intentado ya?</span></li>
+          </ul>
+          <p class="legenda">Las 5 preguntas, en este orden</p>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Pieza 2</p>
+        <h3>El guion de la conversación de descubrimiento</h3>
+        <p class="bom">Para escuchar antes de ofrecer.</p>
+        <p>Una conversación de unos 20 minutos con apertura, las 5 preguntas y el cierre. Incluye también los 5 niveles de cuánto entiende la persona su propio problema, de "aquí todo está bien" a "¿cuánto cuesta?", con qué decir en cada uno, y una ficha para anotar.</p>
+        <p class="analogia"><b>Como en el día a día:</b> el médico que pregunta dónde duele, desde cuándo y qué tomaste, antes de recetar cualquier cosa.</p>
+        <ul class="chips"><li>5 preguntas</li><li>5 niveles</li><li>1 ficha por conversación</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel">
+          <ul class="chips">
+            <li>Clínica</li><li>Restaurante</li><li>Tienda</li><li>Despacho contable</li><li>Inmobiliaria</li><li>Escuela o curso libre</li><li>Gimnasio</li><li>Prestador de servicios</li>
+          </ul>
+          <ul class="linhas" style="margin-top:12px">
+            <li><span class="ic">a</span><span>Respuestas listas a las preguntas repetidas en WhatsApp</span></li>
+            <li><span class="ic">b</span><span>Recordatorio de cita con confirmación</span></li>
+            <li><span class="ic">c</span><span>Mensaje de seguimiento después de la atención</span></li>
+          </ul>
+          <p class="legenda">Las 3 automatizaciones de la línea "Clínica"</p>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Pieza 3</p>
+        <h3>El mapa de automatizaciones por nicho</h3>
+        <p class="bom">Para saber qué preguntar y qué medir en cada tipo de negocio.</p>
+        <p>Son 8 nichos con 3 automatizaciones simples cada uno. En cada una: el dolor que resuelve, la pregunta para hacer en la conversación y qué medir en el antes y en el después. Sirve para elegir el nicho el día 1 y para preparar las conversaciones.</p>
+        <p class="analogia"><b>Como en el día a día:</b> el menú de un restaurante. No necesitas inventar el plato; eliges uno que le vaya bien a quien va a comer.</p>
+        <ul class="chips"><li>8 nichos</li><li>24 automatizaciones</li><li>qué medir en cada una</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel">
+          <ul class="linhas">
+            <li><span class="ic">✉</span><span><b>Invitación</b> <span class="dim">— WhatsApp y correo, segundo mensaje y respuesta al "no"</span></span></li>
+            <li><span class="ic">✉</span><span><b>Caso de estudio</b> <span class="dim">— problema, cómo se midió, antes y después, lo que no funcionó</span></span></li>
+            <li><span class="ic">✉</span><span><b>Testimonio y recomendación</b> <span class="dim">— pedido específico y permiso para publicar</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Pieza 4</p>
+        <h3>Las plantillas de mensaje y de caso</h3>
+        <p class="bom">Para no trabarte a la hora de escribir.</p>
+        <p>Las invitaciones son para gente que conoces, una por persona, sin cara de anuncio. El caso de estudio cabe en una página e incluye lo que no funcionó. El pedido de testimonio ya viene con las preguntas del permiso: si se puede publicar, con nombre o sin nombre, si se pueden mostrar los números.</p>
+        <p class="analogia"><b>Como en el día a día:</b> la tarjeta de cumpleaños con la frase empezada. Solo la completas con lo tuyo.</p>
+        <ul class="chips"><li>3 plantillas</li><li>WhatsApp y correo</li><li>sin spam</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel" data-conf>
+          <div class="ctl"><span>Hoja de cálculo completada</span><button type="button" data-btn>Pausar</button></div>
+          <ul class="linhas conf">
+            <li><span class="ic" data-r="✅">·</span><span>día 7: 20 invitaciones enviadas</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>día 14: 1 problema y la invitación al piloto</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>día 16: antes medido</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>día 18: piloto entregado</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>día 23: después medido</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>día 24: testimonio y permiso pedidos</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>día 25: caso de estudio escrito</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>día 29: 1.ª propuesta pagada enviada</span></li>
+          </ul>
+          <p class="placar" data-placar aria-live="off"></p>
+          <p class="legenda">Los 8 hitos con la hoja de cálculo del ejemplo ficticio.</p>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Pieza 5</p>
+        <h3>La hoja de cálculo (y el marcador, si quieres)</h3>
+        <p class="bom">Para ver dónde estás y cuál es el próximo hito.</p>
+        <p>La hoja de cálculo tiene una fila por día: la tarea, "hecho", cuántas invitaciones, cuántas conversaciones y observaciones. Se abre en Google Sheets, en Excel o en LibreOffice. Es el camino principal. El marcador es opcional: un programa pequeño que lee la hoja y muestra los días hechos por semana, las invitaciones, las conversaciones y el próximo hito.</p>
+        <p class="analogia"><b>Como en el día a día:</b> el tablero de metas en el refrigerador. Marcar el día es lo que hace que vuelvas al día siguiente.</p>
+        <ul class="chips"><li>30 filas</li><li>6 columnas</li><li>marcador opcional</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>Plan</th><th>Guion</th><th>Mapa</th><th>Plantillas</th><th>Hoja de cálculo</th></tr></thead>
+    <tbody>
+      <tr><th>Para qué</th><td>la tarea de hoy</td><td>las preguntas de la conversación</td><td>qué ofrecer y medir</td><td>el texto listo</td><td>marcar y ver el marcador</td></tr>
+      <tr><th>Cuándo</th><td>todos los días</td><td>semana 2</td><td>día 1 y semana 2</td><td>semanas 1 y 4</td><td>todos los días</td></tr>
+      <tr><th>Tú haces</th><td>sigues y marcas</td><td>preguntas y anotas</td><td>eliges una línea</td><td>adaptas y envías</td><td>completas</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== CUESTIONES IMPORTANTES ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Cuestiones importantes</p>
+  <h2>Tres preguntas antes de empezar</h2>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>1</span>¿El desafío garantiza un cliente?</h3>
+    <p class="sub">No. Garantiza un método y constancia: 30 días con una tarea clara por día. Las conversaciones, el piloto y la propuesta son adonde lleva el plan, pero dependen de que alguien diga sí en el camino. El "sí" a la propuesta depende del cliente, de su momento y de tu precio.</p>
+    <figure class="largo m"><img src="../assets/questao-garantia.jpg" alt="Una persona entrega una propuesta de una página a la dueña de una tienda, que la lee pensativa" loading="lazy" width="760" height="507"></figure>
+    <p class="analogia"><b>Como en el día a día:</b> el plan de entrenamiento para una carrera. Garantiza que entrenas todos los días; no garantiza el podio. Sin entrenar, ni siquiera empiezas.</p>
+  </div>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>2</span>¿Por qué un piloto gratis o barato, y por qué medir el antes?</h3>
+    <p class="sub">Porque quien nunca ha vendido necesita primero una prueba. El piloto es pequeño a propósito, y tres cuidados lo convierten en un caso que puedes mostrar:</p>
+    <figure class="largo m"><img src="../assets/questao-piloto.jpg" alt="Una persona sostiene un cronómetro junto a una recepcionista que responde mensajes en el celular" loading="lazy" width="760" height="507"></figure>
+    <div class="tres-c">
+      <div class="bloco"><h3>Alcance cerrado</h3><p class="mut">Una página: qué entra, qué queda fuera, las fechas y el precio. A cambio, una opinión sincera y, si funciona, un testimonio.</p></div>
+      <div class="bloco"><h3>Antes medido</h3><p class="mut">Cuentas (minutos por día, tiempo hasta la respuesta) antes de tocar cualquier cosa, y cuentas de la misma forma al final.</p></div>
+      <div class="bloco"><h3>Autorización por escrito</h3><p class="mut">Un "de acuerdo" del dueño para que accedas a conversaciones, hojas de cálculo o agenda. Los datos de los clientes quedan en sus cuentas, no en las tuyas.</p></div>
+    </div>
+    <p class="analogia"><b>Como en el día a día:</b> la foto de antes de la remodelación. Sin ella, nadie cree en el tamaño del cambio.</p>
+  </div>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>3</span>¿Y si no conozco a nadie del nicho, o no quiero parecer pesado?</h3>
+    <p class="sub">Tu red cercana es más grande de lo que parece, y el kit está hecho para no molestar a nadie:</p>
+    <div class="duas">
+      <div class="bloco"><h3>Quién cuenta en los 20</h3><p class="mut">Quien tiene un negocio en el nicho, quien trabaja en uno, y quien puede presentarte a alguien de ahí: un contador, un proveedor, un excompañero.</p></div>
+      <div class="bloco"><h3>Cómo no volverte spam</h3><p class="mut">Un mensaje por persona, escrito para ella. Un solo segundo contacto, de 3 a 5 días después. El "no" se respeta. Nada de listas compradas ni contactos sacados de sitios web y grupos.</p></div>
+    </div>
+    <p class="mut" style="margin-top:16px">¿Prefieres otro camino? Armar una lista de empresas y llamar pidiendo permiso también funciona desde cero: está en las clases "Lista que convierte" y "Llamada en frío con permiso" del curso Ventas con IA 4 (al final de esta página). Puedes usar los dos.</p>
+  </div>
+</div></section>
+
+<!-- ========== ANTES DE EMPEZAR ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de empezar</p>
+  <h2>Lo que necesitas tener, y lo que el desafío no promete</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Necesitas</h3>
+      <ul class="lista sim">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>De 30 a 60 minutos por día, durante 30 días.</strong><span>Marca el día 1 en tu agenda.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>20 personas que conoces.</strong><span>En el nicho, o que conocen a alguien del nicho.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Saber armar una automatización simple o usar un asistente de IA.</strong><span>No necesitas ser programador ni tener empresa registrada.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Una hoja de cálculo o papel.</strong><span>Google Sheets, Excel, LibreOffice, o el plan impreso.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>El desafío no promete</h3>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Un cliente.</strong><span>El "sí" depende del cliente, de su momento y de tu precio.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Que los números del ejemplo valgan para ti.</strong><span>El ejemplo es ficticio. Los números que valen son los que tú cuentes con tu cliente.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Funcionar para envíos masivos.</strong><span>Está hecho para tu red cercana, una persona a la vez.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Un precio listo.</strong><span>La cuenta la haces tú, con el kit Cuánto Cobrar, en la semana 4.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== EJEMPLO FICTICIO ========== -->
+<section id="exemplo"><div class="wrap">
+  <p class="kicker">Ejemplo ficticio</p>
+  <h2>Cómo queda un ciclo completo, del día 1 al día 30</h2>
+  <p class="selo-ficticio"><b>Ejemplo ficticio</b> La clínica, las personas y los números de tiempo y de respuestas fueron inventados para mostrar el desafío completado. No son datos de mercado ni un resultado prometido.</p>
+  <p class="sub">Lia aprendió automatización con IA y nunca tuvo un cliente. Tiene una prima fisioterapeuta y trabajó dos años en la recepción de un consultorio. Eligió el nicho de clínicas.</p>
+  <div class="ex-sem">
+    <div class="bloco"><span class="sem">Semana 1</span><p>Frase: "Ayudo a clínicas pequeñas a dejar de perder pacientes por tardar en responder en WhatsApp." Envió 20 invitaciones; 11 respondieron hasta el día 7.</p></div>
+    <div class="bloco"><span class="sem">Semana 2</span><p>La meta era 8 conversaciones; tuvo 7 y siguió adelante. El dolor que más se repitió: preguntas repetidas en WhatsApp (4 de las 7).</p></div>
+    <div class="bloco"><span class="sem">Semana 3</span><p>Piloto gratuito en una clínica: respuestas listas para las 8 preguntas más repetidas. Midió el antes el día 16 y entregó el día 18.</p></div>
+    <div class="bloco"><span class="sem">Semana 4</span><p>Midió el después, pidió un testimonio (permiso: solo anonimizado), escribió el caso y envió una propuesta de una página con 3 opciones.</p></div>
+  </div>
+  <div class="numeros">
+    <div class="numero"><span class="fic">Ficticio</span><b>95 → 40 min</b><span>por día de la recepción en las respuestas repetidas, antes y después.</span></div>
+    <div class="numero"><span class="fic">Ficticio</span><b>42 → 9 min</b><span>hasta la primera respuesta a un contacto nuevo, antes y después.</span></div>
+  </div>
+  <div class="real">
+    <p><strong>Lo que es real en este ejemplo:</strong></p>
+    <ul>
+      <li>Las dos cuentas de precio se hicieron con la calculadora del kit Cuánto Cobrar el 07/12/2026, con los datos ficticios del ejemplo. La primera, cobrando solo el piloto, quedó por debajo de su piso: un ajuste pequeño para una sola persona no paga el trabajo de quien lo implementa. La segunda, con alcance ampliado, dio el rango de la propuesta.</li>
+      <li>El marcador del día 30 lo generó el propio marcador del kit, a partir de la hoja de cálculo del ejemplo: 30 de 30 días, 20 de 20 invitaciones, 7 de 8 conversaciones y los 8 hitos cumplidos.</li>
+      <li>Todavía no hay un cliente real conseguido con este kit. Cuando lo haya, irá en un archivo aparte, con fecha y permiso.</li>
+    </ul>
+  </div>
+  <p class="fim-ex"><strong>Cómo termina el ejemplo:</strong> la dueña de la clínica pidió una semana para pensarlo y, ese mismo día, recomendó a dos colegas. La propuesta se envió y todavía no tiene respuesta. Es un final normal: el desafío entrega el camino recorrido y la prueba para mostrar.</p>
+  <p class="sub">El ejemplo completo, con las tablas y las cuentas, está en el <a href="https://github.com/inematds/desafio-30-dias/blob/main/exemplo/ciclo-completo.md" target="_blank" rel="noopener">ciclo completo del ejemplo</a> (en portugués).</p>
+</div></section>
+
+<!-- ========== EN LA PRÁCTICA ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">En la práctica</p>
+  <h2>Empieza hoy, en 3 pasos</h2>
+  <ol class="tres">
+    <li><p>Abre el kit en el repositorio <a href="https://github.com/inematds/desafio-30-dias" target="_blank" rel="noopener">github.com/inematds/desafio-30-dias</a> (la página pública donde están los archivos) y lee el ejemplo ficticio: son los 30 días completados.</p></li>
+    <li><p>Abre la hoja de seguimiento en Google Sheets, Excel o LibreOffice, importándola con separador "Coma" para que las columnas no se junten en una sola. ¿Prefieres papel? Imprime los 4 archivos del plan.</p></li>
+    <li><p>Marca el día 1 en tu agenda, abre la semana 1 y haz la primera tarea. Todos los días, anota en la hoja: "sí" en hecho, cuántas invitaciones y cuántas conversaciones.</p></li>
+  </ol>
+
+  <p class="opcional">¿Quieres ayuda de una IA el día 1? (opcional)</p>
+  <p class="mut" style="margin-top:8px">Pega este pedido en tu asistente de IA (ChatGPT, Claude, Gemini u otro que lea un enlace) y completa los corchetes.</p>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>El texto es para la IA. Tú solo lo copias y completas.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar el pedido</span></button>
+    </div>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/desafio-30-dias (el README, el plano/semana-1.md, el mapa/automacoes-por-nicho.md y el exemplo/ciclo-completo.md). Sé hacer [lo que sabes armar] y conozco personas de [sectores que conoces]. Ayúdame en el día 1 del desafío: sugiere 3 nichos candidatos, hazme las preguntas del plan para darle una nota a cada uno, ayúdame a elegir uno y a escribir mi frase. Después, ayúdame a adaptar la invitación del modelo para 3 personas que voy a mencionar. No inventes números ni promesas, y no envíes mensajes a nadie por mí: yo los envío, una persona a la vez. Los archivos del kit están en portugués; respóndeme en español.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+
+  <div class="cartoes3">
+    <div class="bloco"><h3>¿Quieres usarlo sin instalar nada?</h3><p class="mut">No hace falta instalar: los archivos se leen en el navegador, directo en el repositorio, y la hoja se abre en Google Sheets. O imprime el plan y marca a mano.</p></div>
+    <div class="bloco"><h3>¿Dónde descargarlo?</h3><p class="mut">No hay instalador: es una carpeta con textos, plantillas y la hoja de cálculo. Está en el repositorio <a href="https://github.com/inematds/desafio-30-dias" target="_blank" rel="noopener">github.com/inematds/desafio-30-dias</a>.</p></div>
+    <div class="bloco"><h3>¿Y el marcador?</h3><p class="mut">Es opcional, para quien quiere ver los números de la hoja sumados. Cómo ejecutarlo, qué verifica y el proceso completo están en el <a href="https://github.com/inematds/desafio-30-dias/blob/main/README.es.md" target="_blank" rel="noopener">README</a>.</p></div>
+  </div>
+</div></div></section>
+
+<!-- ========== VIDEO ========== -->
+<section id="video"><div class="wrap">
+  <p class="kicker">Video</p>
+  <h2>Entiéndelo en pocos minutos</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+  <p class="video-pendente">Video explicativo en producción</p>
+</div></section>
+
+<!-- ========== CURSOS Y KITS RELACIONADOS ========== -->
+<section id="relacionados"><div class="wrap">
+  <p class="kicker">Cursos y kits relacionados</p>
+  <h2>Para profundizar, gratis</h2>
+  <div class="rel">
+    <a href="https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Ventas con IA 4 · De Cero al Primer Cliente</b><span class="d">Nicho, auditoría en 4 pasos, precio y el plan de 30 días.</span></a>
+    <a href="https://inematds.github.io/formacao-vendas-ia-consultoria-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Ventas con IA 2 · Playbook de Consultoría</b><span class="d">La llamada de descubrimiento, la solución y un precio que escala.</span></a>
+    <a href="https://inematds.github.io/primeiro-cliente-com-ia/videos/" target="_blank" rel="noopener"><span class="tipo">Videos</span><b>Primer cliente con IA</b><span class="d">Los videos sobre el primer cliente.</span></a>
+    <a href="https://inematds.github.io/kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit · semana 4</span><b>Kit Cuánto Cobrar</b><span class="d">La cuenta de la propuesta, usada en la semana 4.</span></a>
+    <a href="https://inematds.github.io/kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Aparece en Google y en ChatGPT</b><span class="d">Kit gratis de INEMA.</span></a>
+    <a href="https://inematds.github.io/kit-prompt-fotografo/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Kit gratis de INEMA.</span></a>
+    <a href="https://inematds.github.io/kit-sem-aparecer/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sin Aparecer</b><span class="d">Kit gratis de INEMA.</span></a>
+    <a href="https://inematds.github.io/atende-leads/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atiende Leads</b><span class="d">Ejemplo de automatización para estudiar y adaptar.</span></a>
+  </div>
+</div></section>
+
+<!-- ========== PREGUNTAS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Preguntas</p>
+  <h2>Preguntas antes de empezar</h2>
+  <div class="faq">
+    <details><summary>¿Necesito programar?</summary><p>No. El desafío trata de encontrar, escuchar y atender al primer cliente. Necesitas saber armar una automatización simple o usar un asistente de IA; el resto son conversaciones, una hoja de cálculo y textos para adaptar.</p></details>
+    <details><summary>¿Cuesta algo?</summary><p>El kit es gratis y abierto (licencia MIT). El piloto puede ser gratuito o barato: la decisión es tuya, y queda escrita en el alcance.</p></details>
+    <details><summary>¿Necesito tener empresa registrada?</summary><p>Para hacer el desafío, no. Es para estudiantes, freelancers que empiezan o quien quiere cambiar de área.</p></details>
+    <details><summary>¿Las metas de 20 contactos y 8 conversaciones son una estadística?</summary><p>No. Son metas del desafío, para que tengas un número que perseguir. En el ejemplo ficticio, la persona tuvo 7 conversaciones y siguió adelante.</p></details>
+    <details><summary>¿Necesito usar el marcador?</summary><p>No. La hoja de cálculo es el camino principal, y el plan impreso también sirve. El marcador solo suma lo que ya está en la hoja y muestra el próximo hito.</p></details>
+    <details><summary>¿Puedo elegir un nicho que no está en el mapa?</summary><p>El mapa trae 8 nichos para ayudarte el día 1. La elección pasa por las 3 preguntas del plan: tiene dinero, hablas con quien decide, resuelve algo real hoy.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== CIERRE ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>¿Quiénes son las 20 personas que ya conoces?</h2>
+  <p>Empieza hoy por el día 1, gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Ir al inicio</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Desafío 30 Días · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/desafio-30-dias" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+
+<script>
+(function(){
+  var K='desafio-30-dias-theme', b=document.body, t=document.getElementById('tema');
+  var L={claro:'Tema claro',escuro:'Tema oscuro',copiado:'Copiado',aviso:'Pedido copiado.',sel:'Selecciona el texto y copia',pausar:'Pausar',repetir:'Repetir',resumo:'Marcador: '};
+  function rot(){ t.textContent = b.classList.contains('light') ? L.escuro : L.claro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  /* copiar o pedido */
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=L.copiado; av.textContent=L.aviso; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=L.sel; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+
+  /* marcos animados: um loop rAF, pausado fora da tela; movimento reduzido = estado final parado */
+  var el=document.querySelector('[data-conf]'); if(!el) return;
+  var lis=[].slice.call(el.querySelectorAll('.conf li')), pl=el.querySelector('[data-placar]'), btn=el.querySelector('[data-btn]');
+  var PASSO=700, FIM=2600, total=lis.length*PASSO+FIM, tt=0, vis=false, play=true, rodando=false, ult=0;
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function desenha(t){
+    var n=Math.min(lis.length, Math.floor(t/PASSO));
+    lis.forEach(function(li,i){ var ic=li.querySelector('.ic'), r=ic.getAttribute('data-r');
+      if(i<n){ li.classList.add('vis'); ic.textContent=r; }
+      else{ li.classList.remove('vis'); ic.textContent='·'; } });
+    pl.textContent = L.resumo+n+' / '+lis.length;
+  }
+  btn.addEventListener('click',function(){
+    if(reduz){ desenha(total); return; }
+    play=!play; btn.textContent=play?L.pausar:L.repetir; if(play&&tt>=lis.length*PASSO) tt=0; kick();
+  });
+  if(reduz){ play=false; btn.textContent=L.repetir; desenha(total); return; }
+  function kick(){ if(!rodando&&vis&&play){ rodando=true; ult=performance.now(); requestAnimationFrame(loop); } }
+  function loop(now){ if(!vis||!play){ rodando=false; return; } tt+=Math.min(64,now-ult); ult=now; if(tt>=total) tt=0; desenha(tt); requestAnimationFrame(loop); }
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ vis=es[0].isIntersecting; kick(); },{threshold:.15}).observe(el); } else { vis=true; kick(); }
+  desenha(0);
+})();
+</script>
+</body>
+</html>
