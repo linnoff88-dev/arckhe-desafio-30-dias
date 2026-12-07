@@ -14,15 +14,22 @@
 - [ ] Para quem recebeu o convite nos dias 5 e 6 e não respondeu: mande **um** segundo toque curto (modelo no fim de [`../modelos/mensagem-primeiro-contato.md`](../modelos/mensagem-primeiro-contato.md)). Quem recebeu no dia 7 ganha o segundo toque no dia 10. Depois disso, pare.
 - [ ] Confirme as conversas marcadas para amanhã.
 
+Pronto quando: uma ficha copiada para cada conversa marcada, o segundo toque enviado a quem não respondeu aos convites dos dias 5 e 6 e as conversas de amanhã confirmadas.
+
 ## Dias 9 a 13 — Uma ou duas conversas por dia (até 60 min por dia)
 
 Repita em cada um destes 5 dias:
 
 - [ ] **Dia 9** — conversa(s) do dia + ficha preenchida logo depois (10 min)
+  - Pronto quando: uma ficha preenchida para cada conversa do dia e `conversas` anotado na linha do dia 9.
 - [ ] **Dia 10** — conversa(s) do dia + ficha preenchida + segundo toque para quem recebeu o convite no dia 7 e não respondeu
+  - Pronto quando: uma ficha por conversa, `conversas` anotado na linha do dia 10 e o segundo toque enviado a quem recebeu o convite no dia 7 e não respondeu.
 - [ ] **Dia 11** — conversa(s) do dia + ficha preenchida
+  - Pronto quando: uma ficha por conversa, com o nível de 1 a 5 marcado, e `conversas` anotado na linha do dia 11.
 - [ ] **Dia 12** — conversa(s) do dia + ficha preenchida
+  - Pronto quando: uma ficha por conversa, com o próximo passo combinado escrito, e `conversas` anotado na linha do dia 12.
 - [ ] **Dia 13** — conversa(s) do dia + ficha preenchida
+  - Pronto quando: uma ficha por conversa e `conversas` anotado na linha do dia 13; somando os dias 9 a 13, você sabe quantas conversas fez na semana.
 
 Em cada conversa:
 
@@ -44,6 +51,8 @@ Na planilha: `conversas` = quantas conversas você fez no dia.
   - a pessoa está no nível 3 ou acima ("isso me custa caro")?
 - [ ] Escolha a dor com mais "sim" e a pessoa que mais sentiu essa dor.
 - [ ] Mande o convite para o piloto: "Posso fazer isso com você de graça (ou por um valor simbólico), com começo, fim e uma medida combinada? Em troca, peço que você me diga com sinceridade se funcionou."
+
+Pronto quando: as 5 perguntas respondidas (sim ou não) para cada dor candidata, 1 dor escolhida e o convite do piloto enviado à pessoa escolhida.
 
 **Fecha a semana quando:** 1 problema escrito numa frase ("a recepção gasta X por semana respondendo Y") e 1 pessoa que disse sim ao piloto. Ninguém disse sim? Volte às fichas: o próximo da lista costuma estar no nível 3 e só precisa de um convite claro.
 
