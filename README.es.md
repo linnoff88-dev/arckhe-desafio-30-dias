@@ -4,7 +4,7 @@
 
 **¿Aprendiste IA y automatización y todavía no tienes ningún cliente ni un caso para mostrar? Este desafío te da una tarea de 30 a 60 minutos para cada uno de los 30 días, con un camino claro: conversar con quienes ya conoces, hacer un piloto medido antes y después, convertirlo en un caso de estudio y enviar tu primera propuesta pagada.** Kit gratuito de INEMA: 4 semanas con una meta por semana, guion de conversación, plantillas de mensajes, mapa de automatizaciones por nicho, hoja de cálculo y un marcador que te muestra dónde estás.
 
-🎬 Video: <!-- VIDEO -->
+🎬 Video: https://www.youtube.com/watch?v=ob_0g8zgtcU
 
 📖 Guía: https://inematds.github.io/desafio-30-dias/guia/es/
 

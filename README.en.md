@@ -4,7 +4,7 @@
 
 **You've learned AI and automation, but you still don't have a single client or a case to show? This challenge gives you a 30-to-60-minute task for each of the 30 days, with a clear path: talk to people you already know, run a pilot measured before and after, turn it into a case study, and send your first paid proposal.** A free kit from INEMA: 4 weeks with one goal per week, a conversation script, message templates, a map of automations by niche, a spreadsheet, and a scoreboard that shows where you stand.
 
-🎬 Video: <!-- VIDEO -->
+🎬 Video: https://www.youtube.com/watch?v=ob_0g8zgtcU
 
 📖 Guide: https://inematds.github.io/desafio-30-dias/guia/en/
 
