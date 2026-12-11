@@ -68,7 +68,7 @@ Indicou alguém? ____
 
 ---
 
-Para aprofundar (grátis no INEMA):
-- Vendas com IA 2, aula "A call de descoberta": https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
-- Vendas com IA 2, aula "Comunicação é tudo": https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/comunicacao/
-- Vendas com IA 4, aula "Da reunião marcada à fechada": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/reuniao/
+Para aprofundar (grátis no ARCKHÉ AI):
+- Vendas com IA 2, aula "A call de descoberta": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
+- Vendas com IA 2, aula "Comunicação é tudo": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/comunicacao/
+- Vendas com IA 4, aula "Da reunião marcada à fechada": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/reuniao/

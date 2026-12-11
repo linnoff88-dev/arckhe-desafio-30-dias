@@ -58,7 +58,7 @@ Pronto quando: as 5 perguntas respondidas (sim ou não) para cada dor candidata,
 
 ---
 
-Para aprofundar (grátis no INEMA):
-- Vendas com IA 2, aula "A call de descoberta": https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
-- Vendas com IA 2, aula "Autópsia da call" (para melhorar a sua próxima conversa): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/autopsia-call/
-- Vendas com IA 2, aula "Comunicação é tudo" (transformar "muito" e "sempre" em número): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/comunicacao/
+Para aprofundar (grátis no ARCKHÉ AI):
+- Vendas com IA 2, aula "A call de descoberta": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
+- Vendas com IA 2, aula "Autópsia da call" (para melhorar a sua próxima conversa): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/autopsia-call/
+- Vendas com IA 2, aula "Comunicação é tudo" (transformar "muito" e "sempre" em número): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/comunicacao/

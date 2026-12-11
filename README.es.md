@@ -1,12 +1,12 @@
 # Desafío 30 Días: el primer cliente de automatización
 
-[![Desafío 30 Días: el primer cliente de automatización](guia/assets/banner-es.jpg)](https://inematds.github.io/desafio-30-dias/guia/es/)
+[![Desafío 30 Días: el primer cliente de automatización](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/es/)
 
-**¿Aprendiste IA y automatización y todavía no tienes ningún cliente ni un caso para mostrar? Este desafío te da una tarea de 30 a 60 minutos para cada uno de los 30 días, con un camino claro: conversar con quienes ya conoces, hacer un piloto medido antes y después, convertirlo en un caso de estudio y enviar tu primera propuesta pagada.** Kit gratuito de INEMA: 4 semanas con una meta por semana, guion de conversación, plantillas de mensajes, mapa de automatizaciones por nicho, hoja de cálculo y un marcador que te muestra dónde estás.
+**¿Aprendiste IA y automatización y todavía no tienes ningún cliente ni un caso para mostrar? Este desafío te da una tarea de 30 a 60 minutos para cada uno de los 30 días, con un camino claro: conversar con quienes ya conoces, hacer un piloto medido antes y después, convertirlo en un caso de estudio y enviar tu primera propuesta pagada.** Kit gratuito de ARCKHÉ AI: 4 semanas con una meta por semana, guion de conversación, plantillas de mensajes, mapa de automatizaciones por nicho, hoja de cálculo y un marcador que te muestra dónde estás.
 
 🎬 Video: https://www.youtube.com/watch?v=ob_0g8zgtcU
 
-📖 Guía: https://inematds.github.io/desafio-30-dias/guia/es/
+📖 Guía: https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/es/
 
 [🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · 🇪🇸 Español
 
@@ -43,7 +43,7 @@ Cada día tiene una tarea de 30 a 60 minutos, con casillas para marcar. Las meta
 
 ## Cómo usarlo en 5 pasos
 
-1. **Descarga el kit.** Botón verde "Code" → "Download ZIP" en GitHub, o `git clone https://github.com/inematds/desafio-30-dias`.
+1. **Descarga el kit.** Botón verde "Code" → "Download ZIP" en GitHub, o `git clone https://github.com/linnoff88-dev/arckhe-desafio-30-dias`.
 2. **Lee el ejemplo.** [`exemplo/ciclo-completo.md`](exemplo/ciclo-completo.md) muestra los 30 días completados (es ficticio).
 3. **Marca el día 1 en tu agenda** y abre [`plano/semana-1.md`](plano/semana-1.md).
 4. **Anota todos los días** en [`planilha/acompanhamento.csv`](planilha/acompanhamento.csv): "sim" en `feito`, cuántas invitaciones en `contatos`, cuántas conversaciones en `conversas`.
@@ -65,7 +65,7 @@ Para que el marcador pueda leerla, guárdala de nuevo como CSV con las mismas 6 
 
 | # | Paso | Comando o dónde | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit y verificar el marcador | `git clone https://github.com/inematds/desafio-30-dias` · `python3 ferramentas/placar.py --teste` | 🧠 ⚙️ |
+| 1 | Descargar el kit y verificar el marcador | `git clone https://github.com/linnoff88-dev/arckhe-desafio-30-dias` · `python3 ferramentas/placar.py --teste` | 🧠 ⚙️ |
 | 2 | Elegir el nicho con las 3 preguntas y escribir la frase | `plano/semana-1.md` día 1 · `mapa/automacoes-por-nicho.md` | 🧠 |
 | 3 | Hacer una lista de 20 contactos de tu red cercana | `plano/semana-1.md` días 2 y 3 | 🧠 |
 | 4 | Enviar 20 invitaciones, una por persona | `modelos/mensagem-primeiro-contato.md` | 🧠 |
@@ -76,7 +76,7 @@ Para que el marcador pueda leerla, guárdala de nuevo como CSV con las mismas 6 
 | 9 | Armar, probar y entregar la solución pequeña | la herramienta que ya sabes usar | 🧠 🤖 |
 | 10 | Medir el después, pedir testimonio y permiso | `plano/semana-4.md` días 23 y 24 · `modelos/pedido-de-indicacao.md` | 🧠 |
 | 11 | Escribir el caso de estudio | `modelos/estudo-de-caso.md` | 🧠 🤖 |
-| 12 | Hacer el cálculo y la propuesta de una página | [kit Cuánto Cobrar](https://inematds.github.io/kit-quanto-cobrar/guia/) | 🧠 ⚙️ |
+| 12 | Hacer el cálculo y la propuesta de una página | [kit Cuánto Cobrar](https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/) | 🧠 ⚙️ |
 | 13 | Enviar la propuesta y pedir recomendación | `plano/semana-4.md` día 29 | 🧠 |
 | 14 | Revisar el marcador y planear los próximos 30 días | `python3 ferramentas/placar.py planilha/acompanhamento.csv` | ⚙️ 🧠 |
 
@@ -88,25 +88,25 @@ No uses el kit para envíos masivos, listas compradas ni contactos sacados de si
 
 ## Cursos y kits relacionados
 
-Para profundizar, gratis, en INEMA:
+Para profundizar, gratis, en ARCKHÉ AI:
 
-- **Ventas con IA 4 · De Cero al Primer Cliente:** https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/
-  - clase "Olas, confianza y nicho" (semana 1): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/nicho/
-  - clase "La auditoría de IA en 4 pasos" (alcance y autorización, semana 3): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/auditoria/
-  - clase "El precio es una prueba" (semana 4): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
-  - clase "Entregar, dar seguimiento y el plan de 30 días" (semanas 3 y 4): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
-- **Ventas con IA 2 · Playbook de Consultoría:** https://inematds.github.io/formacao-vendas-ia-consultoria-v72/
-  - clase "La llamada de descubrimiento" (semana 2): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
-  - clase "Solución y precio que escala" (línea base y piloto, semana 3): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
-- **Videos "Primer cliente con IA":** https://inematds.github.io/primeiro-cliente-com-ia/videos/
-- **Kit Cuánto Cobrar** (semana 4): https://inematds.github.io/kit-quanto-cobrar/guia/
-- **Kit Aparece en Google y en ChatGPT:** https://inematds.github.io/kit-apareca-nas-ias/guia/
-- **Kit Prompt Fotógrafo:** https://inematds.github.io/kit-prompt-fotografo/guia/
-- **Kit Sin Aparecer:** https://inematds.github.io/kit-sem-aparecer/guia/
-- **Atiende Leads** (ejemplo de automatización para estudiar y adaptar): https://inematds.github.io/atende-leads/guia/
+- **Ventas con IA 4 · De Cero al Primer Cliente:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/
+  - clase "Olas, confianza y nicho" (semana 1): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/nicho/
+  - clase "La auditoría de IA en 4 pasos" (alcance y autorización, semana 3): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/auditoria/
+  - clase "El precio es una prueba" (semana 4): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
+  - clase "Entregar, dar seguimiento y el plan de 30 días" (semanas 3 y 4): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
+- **Ventas con IA 2 · Playbook de Consultoría:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/
+  - clase "La llamada de descubrimiento" (semana 2): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
+  - clase "Solución y precio que escala" (línea base y piloto, semana 3): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
+- **Videos "Primer cliente con IA":** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/primeiro-cliente-com-ia/videos/
+- **Kit Cuánto Cobrar** (semana 4): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Kit Aparece en Google y en ChatGPT:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Kit Prompt Fotógrafo:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Kit Sin Aparecer:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Atiende Leads** (ejemplo de automatización para estudiar y adaptar): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
 
-Todo abierto y gratuito en [inema.club](https://inema.club).
+Todo abierto y gratuito en [arckhe](https://linnoff88-dev.github.io/arckhe-desafio-30-dias).
 
 ## Licencia
 
-MIT, © 2026 INEMA. Úsalo, adáptalo y compártelo libremente. Consulta [LICENSE](LICENSE).
+MIT, © 2026 ARCKHÉ AI. Úsalo, adáptalo y compártelo libremente. Consulta [LICENSE](LICENSE).

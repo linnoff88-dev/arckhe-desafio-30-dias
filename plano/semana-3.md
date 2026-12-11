@@ -22,7 +22,7 @@
 
 Pronto quando: o escopo de uma página com os 6 itens enviado ao cliente e o pedido de autorização por escrito feito na mesma mensagem.
 
-Modelos de escopo: [kit Quanto Cobrar, `proposta/escopo.md`](https://inematds.github.io/kit-quanto-cobrar/guia/).
+Modelos de escopo: [kit Quanto Cobrar, `proposta/escopo.md`](https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/).
 
 ## Dia 16 — Medir o antes (linha de base) (45 min)
 
@@ -74,8 +74,8 @@ Pronto quando: a linha do dia 21 preenchida na planilha, o rascunho do estudo de
 
 ---
 
-Para aprofundar (grátis no INEMA):
-- Vendas com IA 2, aula "Solução e preço que escala" (levantar, medir a linha de base, pilotar): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
-- Vendas com IA 4, aula "A auditoria de IA em 4 passos" (autorização por escrito e escopo): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/auditoria/
-- Vendas com IA 4, aula "Entregar, acompanhar e o plano de 30 dias": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
-- Exemplo de automação que você pode estudar e adaptar: Atende Leads, https://inematds.github.io/atende-leads/guia/
+Para aprofundar (grátis no ARCKHÉ AI):
+- Vendas com IA 2, aula "Solução e preço que escala" (levantar, medir a linha de base, pilotar): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
+- Vendas com IA 4, aula "A auditoria de IA em 4 passos" (autorização por escrito e escopo): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/auditoria/
+- Vendas com IA 4, aula "Entregar, acompanhar e o plano de 30 dias": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
+- Exemplo de automação que você pode estudar e adaptar: Atende Leads, https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/

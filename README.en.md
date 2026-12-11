@@ -1,12 +1,12 @@
 # 30-Day Challenge: your first automation client
 
-[![30-Day Challenge: your first automation client](guia/assets/banner-en.jpg)](https://inematds.github.io/desafio-30-dias/guia/en/)
+[![30-Day Challenge: your first automation client](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/en/)
 
-**You've learned AI and automation, but you still don't have a single client or a case to show? This challenge gives you a 30-to-60-minute task for each of the 30 days, with a clear path: talk to people you already know, run a pilot measured before and after, turn it into a case study, and send your first paid proposal.** A free kit from INEMA: 4 weeks with one goal per week, a conversation script, message templates, a map of automations by niche, a spreadsheet, and a scoreboard that shows where you stand.
+**You've learned AI and automation, but you still don't have a single client or a case to show? This challenge gives you a 30-to-60-minute task for each of the 30 days, with a clear path: talk to people you already know, run a pilot measured before and after, turn it into a case study, and send your first paid proposal.** A free kit from ARCKHÉ AI: 4 weeks with one goal per week, a conversation script, message templates, a map of automations by niche, a spreadsheet, and a scoreboard that shows where you stand.
 
 🎬 Video: https://www.youtube.com/watch?v=ob_0g8zgtcU
 
-📖 Guide: https://inematds.github.io/desafio-30-dias/guia/en/
+📖 Guide: https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/en/
 
 [🇧🇷 Português](README.md) · 🇺🇸 English · [🇪🇸 Español](README.es.md)
 
@@ -43,7 +43,7 @@ Each day has a 30-to-60-minute task, with boxes to check. The goals (20 contacts
 
 ## How to use it in 5 steps
 
-1. **Download the kit.** Green "Code" button → "Download ZIP" on GitHub, or `git clone https://github.com/inematds/desafio-30-dias`.
+1. **Download the kit.** Green "Code" button → "Download ZIP" on GitHub, or `git clone https://github.com/linnoff88-dev/arckhe-desafio-30-dias`.
 2. **Read the example.** [`exemplo/ciclo-completo.md`](exemplo/ciclo-completo.md) shows all 30 days filled in (it's fictional).
 3. **Put day 1 on your calendar** and open [`plano/semana-1.md`](plano/semana-1.md).
 4. **Log every day** in [`planilha/acompanhamento.csv`](planilha/acompanhamento.csv): "sim" (yes) in `feito`, the number of invitations in `contatos`, the number of conversations in `conversas`.
@@ -65,7 +65,7 @@ For the scoreboard to read it, save it again as CSV with the same 6 columns. The
 
 | # | Step | Command or where | Who |
 |---|---|---|---|
-| 1 | Download the kit and check the scoreboard | `git clone https://github.com/inematds/desafio-30-dias` · `python3 ferramentas/placar.py --teste` | 🧠 ⚙️ |
+| 1 | Download the kit and check the scoreboard | `git clone https://github.com/linnoff88-dev/arckhe-desafio-30-dias` · `python3 ferramentas/placar.py --teste` | 🧠 ⚙️ |
 | 2 | Pick your niche using the 3 questions and write your one-liner | `plano/semana-1.md` day 1 · `mapa/automacoes-por-nicho.md` | 🧠 |
 | 3 | List 20 contacts from your close network | `plano/semana-1.md` days 2 and 3 | 🧠 |
 | 4 | Send 20 invitations, one person at a time | `modelos/mensagem-primeiro-contato.md` | 🧠 |
@@ -76,7 +76,7 @@ For the scoreboard to read it, save it again as CSV with the same 6 columns. The
 | 9 | Build, test, and deliver the small solution | the tool you already know how to use | 🧠 🤖 |
 | 10 | Measure the "after," ask for a testimonial and permission | `plano/semana-4.md` days 23 and 24 · `modelos/pedido-de-indicacao.md` | 🧠 |
 | 11 | Write the case study | `modelos/estudo-de-caso.md` | 🧠 🤖 |
-| 12 | Run the numbers and write a one-page proposal | [How Much to Charge kit](https://inematds.github.io/kit-quanto-cobrar/guia/) | 🧠 ⚙️ |
+| 12 | Run the numbers and write a one-page proposal | [How Much to Charge kit](https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/) | 🧠 ⚙️ |
 | 13 | Send the proposal and ask for a referral | `plano/semana-4.md` day 29 | 🧠 |
 | 14 | Check the scoreboard and plan the next 30 days | `python3 ferramentas/placar.py planilha/acompanhamento.csv` | ⚙️ 🧠 |
 
@@ -88,25 +88,25 @@ Don't use the kit for mass messaging, purchased lists, or contacts scraped from 
 
 ## Related courses and kits
 
-To go deeper, for free, at INEMA:
+To go deeper, for free, at ARCKHÉ AI:
 
-- **AI Sales 4 · From Zero to Your First Client:** https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/
-  - lesson "Waves, trust, and niche" (week 1): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/nicho/
-  - lesson "The AI audit in 4 steps" (scope and authorization, week 3): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/auditoria/
-  - lesson "Price is a test" (week 4): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
-  - lesson "Delivering, following up, and the 30-day plan" (weeks 3 and 4): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
-- **AI Sales 2 · Consulting Playbook:** https://inematds.github.io/formacao-vendas-ia-consultoria-v72/
-  - lesson "The discovery call" (week 2): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
-  - lesson "Solutions and pricing that scale" (baseline and pilot, week 3): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
-- **"First Client with AI" videos:** https://inematds.github.io/primeiro-cliente-com-ia/videos/
-- **How Much to Charge kit** (week 4): https://inematds.github.io/kit-quanto-cobrar/guia/
-- **Show Up on Google and ChatGPT kit:** https://inematds.github.io/kit-apareca-nas-ias/guia/
-- **Photographer Prompt kit:** https://inematds.github.io/kit-prompt-fotografo/guia/
-- **Faceless Content kit:** https://inematds.github.io/kit-sem-aparecer/guia/
-- **Lead Responder** (an example automation to study and adapt): https://inematds.github.io/atende-leads/guia/
+- **AI Sales 4 · From Zero to Your First Client:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/
+  - lesson "Waves, trust, and niche" (week 1): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/nicho/
+  - lesson "The AI audit in 4 steps" (scope and authorization, week 3): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/auditoria/
+  - lesson "Price is a test" (week 4): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
+  - lesson "Delivering, following up, and the 30-day plan" (weeks 3 and 4): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
+- **AI Sales 2 · Consulting Playbook:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/
+  - lesson "The discovery call" (week 2): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/call-descoberta/
+  - lesson "Solutions and pricing that scale" (baseline and pilot, week 3): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
+- **"First Client with AI" videos:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/primeiro-cliente-com-ia/videos/
+- **How Much to Charge kit** (week 4): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Show Up on Google and ChatGPT kit:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Photographer Prompt kit:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Faceless Content kit:** https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- **Lead Responder** (an example automation to study and adapt): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
 
-Everything is open and free at [inema.club](https://inema.club).
+Everything is open and free at [arckhe](https://linnoff88-dev.github.io/arckhe-desafio-30-dias).
 
 ## License
 
-MIT, © 2026 INEMA. Use, adapt, and share freely. See [LICENSE](LICENSE).
+MIT, © 2026 ARCKHÉ AI. Use, adapt, and share freely. See [LICENSE](LICENSE).

@@ -38,7 +38,7 @@ Pronto quando: as 6 partes do modelo preenchidas (problema, antes, o que foi fei
 ## Dia 26 — Levantar os números da proposta (45 min)
 
 - [ ] Escolha a proposta: continuar e ampliar o piloto com o mesmo cliente, resolver o próximo problema que apareceu no dia 22, ou levar o mesmo serviço para outra pessoa da sua lista de 20.
-- [ ] Pergunte ao cliente o que o [kit Quanto Cobrar](https://inematds.github.io/kit-quanto-cobrar/guia/) pede: quem faz a tarefa, quanto ganha, quantas horas por semana, quantas pessoas, quanto a automação tira e quanto custam as ferramentas.
+- [ ] Pergunte ao cliente o que o [kit Quanto Cobrar](https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/) pede: quem faz a tarefa, quanto ganha, quantas horas por semana, quantas pessoas, quanto a automação tira e quanto custam as ferramentas.
 
 Pronto quando: a proposta escolhida e as 6 perguntas do kit feitas ao cliente, com as respostas anotadas.
 
@@ -77,9 +77,9 @@ Pronto quando: o placar rodado, as 3 linhas escritas, a resposta da proposta ano
 
 ---
 
-Para aprofundar (grátis no INEMA):
-- Kit Quanto Cobrar (use nos dias 26 a 28): https://inematds.github.io/kit-quanto-cobrar/guia/
-- Vendas com IA 4, aula "Preço é teste": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
-- Vendas com IA 4, aula "Da reunião marcada à fechada": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/reuniao/
-- Vendas com IA 4, aula "Entregar, acompanhar e o plano de 30 dias": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
-- Kit Apareça no Google e no ChatGPT (para o seu caso ser encontrado): https://inematds.github.io/kit-apareca-nas-ias/guia/
+Para aprofundar (grátis no ARCKHÉ AI):
+- Kit Quanto Cobrar (use nos dias 26 a 28): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/
+- Vendas com IA 4, aula "Preço é teste": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
+- Vendas com IA 4, aula "Da reunião marcada à fechada": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/reuniao/
+- Vendas com IA 4, aula "Entregar, acompanhar e o plano de 30 dias": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/entrega/
+- Kit Apareça no Google e no ChatGPT (para o seu caso ser encontrado): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/

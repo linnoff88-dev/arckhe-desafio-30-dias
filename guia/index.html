@@ -5,16 +5,17 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Desafio 30 Dias: o primeiro cliente de automação — kit grátis do INEMA</title>
-<meta name="description" content="Kit grátis do INEMA para quem aprendeu automação e ainda não tem cliente: 30 dias com uma tarefa por dia, roteiro de conversa, modelos de mensagem, mapa de automações por nicho, planilha e um exemplo fictício completo.">
-<meta property="og:title" content="Desafio 30 Dias: o primeiro cliente de automação — kit grátis do INEMA">
-<meta property="og:description" content="Você aprendeu automação. Falta o primeiro cliente. Uma tarefa por dia, do primeiro convite à primeira proposta. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/desafio-30-dias/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/desafio-30-dias/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/desafio-30-dias/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/desafio-30-dias/guia/es/">
+<title>Desafio 30 Dias: o primeiro cliente de automação — kit grátis do ARCKHÉ AI</title>
+<meta name="description" content="Kit grátis do ARCKHÉ AI para quem aprendeu automação e ainda não tem cliente: 30 dias com uma tarefa por dia, roteiro de conversa, modelos de mensagem, mapa de automações por nicho, planilha e um exemplo fictício completo.">
+<meta property="og:title" content="Desafio 30 Dias: o primeiro cliente de automação — kit grátis do ARCKHÉ AI">
+<meta property="og:description" content="Você aprendeu automação. Falta o primeiro cliente. Uma tarefa por dia, do primeiro convite à primeira proposta. Grátis no arckhe, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -22,20 +23,20 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;
-    --amb:#FACC15; --amb-t:#FACC15;
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --fill:#6C67BD; --tinta:#0a0a14;
+    --amb:#6C67BD; --amb-t:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
     --ok:#4ade80; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb:#a16207; --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb:#6C67BD; --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --ok:#15803d; --bad:#A83426;
     color-scheme:light;
   }
@@ -46,7 +47,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -59,7 +60,7 @@
   .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -72,11 +73,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.05rem,1.9vw,1.3rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.17rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -248,7 +249,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -285,9 +286,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#passos">As 4 semanas</a><a href="#kit">O kit</a><a href="#importantes">Questões</a><a href="#exemplo">Exemplo</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#relacionados">Cursos</a>
@@ -329,7 +328,7 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">Em uma frase</p>
-  <p class="frase"><strong>Você quer o seu primeiro cliente de automação e um caso de verdade para mostrar.</strong> Este desafio gratuito do INEMA transforma isso em 30 tarefas curtas, uma por dia, em 4 semanas. Ele traz:</p>
+  <p class="frase"><strong>Você quer o seu primeiro cliente de automação e um caso de verdade para mostrar.</strong> Este desafio gratuito do ARCKHÉ AI transforma isso em 30 tarefas curtas, uma por dia, em 4 semanas. Ele traz:</p>
   <ul class="tres-j">
     <li><b>o plano dos 30 dias</b>: cada dia com tarefa, tempo e "pronto quando";</li>
     <li><b>o roteiro da conversa</b>: as 5 perguntas para descobrir o problema do negócio;</li>
@@ -412,7 +411,7 @@
     <article class="passo">
       <header><span class="n">4</span><h3><small>Semana 4 · dias 22 a 30</small>Transforme em caso e envie a proposta</h3></header>
       <div class="quem"><span class="tag">Você</span><p>Mede o depois do mesmo jeito, pede um depoimento e a permissão para publicar, escreve o estudo de caso em uma página e pede indicação.</p></div>
-      <div class="quem"><span class="tag prog">A conta</span><p>O <a href="https://inematds.github.io/kit-quanto-cobrar/guia/" target="_blank" rel="noopener">kit Quanto Cobrar</a> calcula o piso e a faixa de preço. Você escreve a proposta de uma página e envia no dia 29.</p></div>
+      <div class="quem"><span class="tag prog">A conta</span><p>O <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/" target="_blank" rel="noopener">kit Quanto Cobrar</a> calcula o piso e a faixa de preço. Você escreve a proposta de uma página e envia no dia 29.</p></div>
       <p class="porque"><span>Por quê</span>Um caso com antes e depois é o que faz o próximo cliente acreditar em você.</p>
     </article>
   </div>
@@ -644,7 +643,7 @@
     </ul>
   </div>
   <p class="fim-ex"><strong>Como o exemplo termina:</strong> a dona da clínica pediu uma semana para pensar e, no mesmo dia, indicou duas colegas. A proposta foi enviada e ainda não tem resposta. É um fim normal: o desafio entrega o caminho feito e a prova para mostrar.</p>
-  <p class="sub">O exemplo inteiro, com as tabelas e as contas, está no <a href="https://github.com/inematds/desafio-30-dias/blob/main/exemplo/ciclo-completo.md" target="_blank" rel="noopener">ciclo completo do exemplo</a>.</p>
+  <p class="sub">O exemplo inteiro, com as tabelas e as contas, está no <a href="https://github.com/linnoff88-dev/arckhe-desafio-30-dias/blob/main/exemplo/ciclo-completo.md" target="_blank" rel="noopener">ciclo completo do exemplo</a>.</p>
 </div></section>
 
 <!-- ========== NA PRÁTICA ========== -->
@@ -652,7 +651,7 @@
   <p class="kicker">Na prática</p>
   <h2>Comece hoje, em 3 passos</h2>
   <ol class="tres">
-    <li><p>Abra o kit no repositório <a href="https://github.com/inematds/desafio-30-dias" target="_blank" rel="noopener">github.com/inematds/desafio-30-dias</a> (a página pública onde os arquivos ficam) e leia o exemplo fictício: são os 30 dias preenchidos.</p></li>
+    <li><p>Abra o kit no repositório <a href="https://github.com/linnoff88-dev/arckhe-desafio-30-dias" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-desafio-30-dias</a> (a página pública onde os arquivos ficam) e leia o exemplo fictício: são os 30 dias preenchidos.</p></li>
     <li><p>Abra a planilha de acompanhamento no Google Sheets, no Excel ou no LibreOffice, importando como "Vírgula" para as colunas não virarem uma só. Prefere papel? Imprima os 4 arquivos do plano.</p></li>
     <li><p>Marque o dia 1 na agenda, abra a semana 1 e faça a primeira tarefa. Todo dia, anote na planilha: "sim" em feito, quantos convites (coluna <code>contatos</code>) e quantas conversas.</p></li>
   </ol>
@@ -665,14 +664,14 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/desafio-30-dias (o README, o plano/semana-1.md, o mapa/automacoes-por-nicho.md e o exemplo/ciclo-completo.md). Eu sei fazer [o que você sabe montar] e conheço pessoas de [setores que você conhece]. Me ajude no dia 1 do desafio: sugira 3 nichos candidatos, me faça as perguntas do plano para dar nota a cada um, me ajude a escolher um e a escrever a minha frase. Depois, me ajude a adaptar o convite do modelo para 3 pessoas que eu vou citar. Não invente números nem promessas, e não envie mensagem a ninguém por mim: eu envio, uma pessoa por vez.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-desafio-30-dias (o README, o plano/semana-1.md, o mapa/automacoes-por-nicho.md e o exemplo/ciclo-completo.md). Eu sei fazer [o que você sabe montar] e conheço pessoas de [setores que você conhece]. Me ajude no dia 1 do desafio: sugira 3 nichos candidatos, me faça as perguntas do plano para dar nota a cada um, me ajude a escolher um e a escrever a minha frase. Depois, me ajude a adaptar o convite do modelo para 3 pessoas que eu vou citar. Não invente números nem promessas, e não envie mensagem a ninguém por mim: eu envio, uma pessoa por vez.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
 
   <div class="cartoes3">
     <div class="bloco"><h3>Quer usar sem instalar nada?</h3><p class="mut">Não precisa instalar: os arquivos se leem no navegador, direto no repositório, e a planilha abre no Google Sheets. Ou imprima o plano e marque à mão.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com textos, modelos e a planilha. Está no repositório <a href="https://github.com/inematds/desafio-30-dias" target="_blank" rel="noopener">github.com/inematds/desafio-30-dias</a>.</p></div>
-    <div class="bloco"><h3>E o placar?</h3><p class="mut">É opcional, para quem quer ver os números da planilha somados. Como rodar, o que ele confere e o processo completo estão nas instruções da página inicial do repositório (<a href="https://github.com/inematds/desafio-30-dias#readme" target="_blank" rel="noopener">README</a>); precisa do Python instalado.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com textos, modelos e a planilha. Está no repositório <a href="https://github.com/linnoff88-dev/arckhe-desafio-30-dias" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-desafio-30-dias</a>.</p></div>
+    <div class="bloco"><h3>E o placar?</h3><p class="mut">É opcional, para quem quer ver os números da planilha somados. Como rodar, o que ele confere e o processo completo estão nas instruções da página inicial do repositório (<a href="https://github.com/linnoff88-dev/arckhe-desafio-30-dias#readme" target="_blank" rel="noopener">README</a>); precisa do Python instalado.</p></div>
   </div>
 </div></div></section>
 
@@ -688,14 +687,14 @@
   <p class="kicker">Cursos e kits relacionados</p>
   <h2>Para ir mais fundo, de graça</h2>
   <div class="rel">
-    <a href="https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Vendas com IA 4 · Do Zero ao Primeiro Cliente</b><span class="d">Nicho, auditoria em 4 passos, preço e o plano de 30 dias.</span></a>
-    <a href="https://inematds.github.io/formacao-vendas-ia-consultoria-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Vendas com IA 2 · Playbook de Consultoria</b><span class="d">A call de descoberta, solução e preço que escala.</span></a>
-    <a href="https://inematds.github.io/primeiro-cliente-com-ia/videos/" target="_blank" rel="noopener"><span class="tipo">Vídeos</span><b>Primeiro cliente com IA</b><span class="d">Os vídeos sobre o primeiro cliente.</span></a>
-    <a href="https://inematds.github.io/kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit · semana 4</span><b>Kit Quanto Cobrar</b><span class="d">A conta da proposta, usada na semana 4.</span></a>
-    <a href="https://inematds.github.io/kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Apareça no Google e no ChatGPT</b><span class="d">Kit grátis do INEMA.</span></a>
-    <a href="https://inematds.github.io/kit-prompt-fotografo/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Kit grátis do INEMA.</span></a>
-    <a href="https://inematds.github.io/kit-sem-aparecer/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sem Aparecer</b><span class="d">Kit grátis do INEMA.</span></a>
-    <a href="https://inematds.github.io/atende-leads/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atende Leads</b><span class="d">Exemplo de automação para estudar e adaptar.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Vendas com IA 4 · Do Zero ao Primeiro Cliente</b><span class="d">Nicho, auditoria em 4 passos, preço e o plano de 30 dias.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-consultoria-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Vendas com IA 2 · Playbook de Consultoria</b><span class="d">A call de descoberta, solução e preço que escala.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/primeiro-cliente-com-ia/videos/" target="_blank" rel="noopener"><span class="tipo">Vídeos</span><b>Primeiro cliente com IA</b><span class="d">Os vídeos sobre o primeiro cliente.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit · semana 4</span><b>Kit Quanto Cobrar</b><span class="d">A conta da proposta, usada na semana 4.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Apareça no Google e no ChatGPT</b><span class="d">Kit grátis do ARCKHÉ AI.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Kit grátis do ARCKHÉ AI.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sem Aparecer</b><span class="d">Kit grátis do ARCKHÉ AI.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atende Leads</b><span class="d">Exemplo de automação para estudar e adaptar.</span></a>
   </div>
 </div></section>
 
@@ -716,7 +715,7 @@
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>Quem são as 20 pessoas que você já conhece?</h2>
-  <p>Comece pelo dia 1 hoje, grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Comece pelo dia 1 hoje, grátis no <a href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o começo</a></div>
 </div></section>
 
@@ -724,9 +723,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Desafio 30 Dias · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/desafio-30-dias" target="_blank" rel="noopener">GitHub</a>
+    <span>Desafio 30 Dias · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-desafio-30-dias" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-desafio-30-dias" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

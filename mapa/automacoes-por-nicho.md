@@ -76,4 +76,4 @@ Nenhum número aqui: os números vêm do seu cliente.
 
 **Cuidado:** se na conversa aparecer que as informações estão espalhadas por todo lado (na cabeça de uma pessoa, em vários cadernos, em conversas antigas), a primeira entrega não é automação: é organizar onde as coisas ficam. Isso também é um piloto válido.
 
-Um exemplo de automação completa, de código aberto, para estudar e adaptar: **Atende Leads** (atende os leads do WhatsApp, qualifica e passa para quem está livre na equipe): https://inematds.github.io/atende-leads/guia/
+Um exemplo de automação completa, de código aberto, para estudar e adaptar: **Atende Leads** (atende os leads do WhatsApp, qualifica e passa para quem está livre na equipe): https://linnoff88-dev.github.io/arckhe-desafio-30-dias/guia/

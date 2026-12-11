@@ -72,7 +72,7 @@ Pronto quando: `contatos` = 6 na linha do dia 7 (20 somando os dias 5 a 7), as r
 
 ---
 
-Para aprofundar (grátis no INEMA):
-- Vendas com IA 4, aula "Ondas, confiança e nicho": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/nicho/
-- Vendas com IA 4, aula "Lista que converte": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/lista/
-- Vendas com IA 4, aula "Ligação fria com permissão": https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/ligacao/
+Para aprofundar (grátis no ARCKHÉ AI):
+- Vendas com IA 4, aula "Ondas, confiança e nicho": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/nicho/
+- Vendas com IA 4, aula "Lista que converte": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/lista/
+- Vendas com IA 4, aula "Ligação fria com permissão": https://linnoff88-dev.github.io/arckhe-desafio-30-dias/formacao-vendas-ia-primeiro-cliente-v72/aulas/ligacao/
